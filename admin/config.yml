@@ -1,0 +1,203 @@
+# OMAR GROUP — Decap CMS yapılandırması
+# Not: Panelin çalışması için GitHub OAuth bağlantısı gerekir (bkz. README.md).
+
+backend:
+  name: github
+  repo: omerdamlayc-stack/Omargroup
+  branch: main
+
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+locale: "tr"
+site_url: https://www.omargroup.com.tr
+
+# Ortak i18n alan şablonu: her metin {tr, en} çifti olarak tutulur.
+collections:
+  - name: "haberler"
+    label: "Haberler"
+    files:
+      - name: "news"
+        label: "Haber Listesi"
+        file: "content/news.json"
+        fields:
+          - { name: "heading", label: "Başlık", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "intro", label: "Giriş", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "empty", label: "Boş durum metni", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "_usage", label: "Kullanım notu", widget: "string", required: false }
+          - name: "items"
+            label: "Haberler"
+            widget: "list"
+            fields:
+              - { name: "id", label: "Kimlik (benzersiz)", widget: "string" }
+              - { name: "draft", label: "Taslak (yayınlanmaz)", widget: "boolean", default: true }
+              - { name: "slug", label: "URL", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "date", label: "Tarih (YYYY-AA-GG)", widget: "string" }
+              - { name: "category", label: "Kategori", widget: "select", options: ["yatirim", "is-birligi", "proje", "fuar", "ihracat", "kurumsal"] }
+              - { name: "company", label: "İlgili şirket id", widget: "string", required: false }
+              - { name: "title", label: "Başlık", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "excerpt", label: "Özet", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+              - { name: "body", label: "Metin", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+              - { name: "image", label: "Görsel", widget: "string", required: false }
+
+  - name: "projeler"
+    label: "Projeler"
+    files:
+      - name: "projects"
+        label: "Proje Listesi"
+        file: "content/projects.json"
+        fields:
+          - { name: "heading", label: "Başlık", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "intro", label: "Giriş", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "empty", label: "Boş durum metni", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "_usage", label: "Kullanım notu", widget: "string", required: false }
+          - name: "items"
+            label: "Projeler"
+            widget: "list"
+            fields:
+              - { name: "id", label: "Kimlik", widget: "string" }
+              - { name: "draft", label: "Taslak", widget: "boolean", default: true }
+              - { name: "slug", label: "URL", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "title", label: "Proje adı", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "location", label: "Konum", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "country", label: "Ülke kodu (TR, CH...)", widget: "string" }
+              - { name: "year", label: "Yıl", widget: "string" }
+              - { name: "company", label: "Grup şirketi id", widget: "string" }
+              - { name: "sector", label: "Sektör id", widget: "string" }
+              - { name: "summary", label: "Özet", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+              - { name: "body", label: "Açıklama", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+              - { name: "images", label: "Görseller", widget: "list", required: false, field: {name: image, label: Görsel, widget: string} }
+              - { name: "scope", label: "Kapsam maddeleri", widget: "list", required: false, fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+
+  - name: "kurumsal-veriler"
+    label: "Kurumsal Veriler"
+    files:
+      - name: "stats"
+        label: "Göstergeler (sayaçlar)"
+        file: "content/stats.json"
+        fields:
+          - { name: "note", label: "Dipnot", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "_usage", label: "Kullanım notu", widget: "string", required: false }
+          - name: "items"
+            label: "Göstergeler"
+            widget: "list"
+            fields:
+              - { name: "id", label: "Kimlik", widget: "string" }
+              - { name: "value", label: "Değer (boş = veri bekleniyor)", widget: "number", required: false, value_type: "int" }
+              - { name: "suffix", label: "Ek ( +, m² )", widget: "string", required: false }
+              - { name: "label", label: "Etiket", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+      - name: "locations"
+        label: "Lokasyonlar"
+        file: "content/locations.json"
+        fields:
+          - { name: "heading", label: "Başlık", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "message", label: "Mesaj", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "_usage", label: "Kullanım notu", widget: "string", required: false }
+          - name: "items"
+            label: "Ofisler"
+            widget: "list"
+            fields:
+              - { name: "id", label: "Kimlik", widget: "string" }
+              - { name: "order", label: "Sıra", widget: "number", value_type: "int" }
+              - { name: "active", label: "Aktif", widget: "boolean", default: true }
+              - { name: "type", label: "Tür", widget: "select", options: ["hq", "production", "office"] }
+              - { name: "city", label: "Şehir", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "country", label: "Ülke", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "role", label: "Rol", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "lat", label: "Enlem", widget: "number", value_type: "float" }
+              - { name: "lon", label: "Boylam", widget: "number", value_type: "float" }
+              - { name: "address", label: "Adres", widget: "string", required: false }
+              - { name: "phone", label: "Telefon", widget: "string", required: false }
+              - { name: "email", label: "E-posta", widget: "string", required: false }
+              - { name: "verified", label: "Doğrulandı", widget: "boolean", default: false }
+              - { name: "labelAnchor", label: "Harita etiket yönü", widget: "select", options: ["start", "end"], required: false }
+              - { name: "labelDy", label: "Harita etiket dikey konumu", widget: "number", required: false, value_type: "int" }
+      - name: "milestones"
+        label: "Kilometre Taşları"
+        file: "content/milestones.json"
+        fields:
+          - { name: "heading", label: "Başlık", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "intro", label: "Giriş", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "note", label: "Boş durum notu", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "_usage", label: "Kullanım notu", widget: "string", required: false }
+          - name: "items"
+            label: "Kilometre taşları"
+            widget: "list"
+            fields:
+              - { name: "year", label: "Yıl", widget: "string" }
+              - { name: "draft", label: "Taslak", widget: "boolean", default: true }
+              - { name: "title", label: "Başlık", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "text", label: "Metin", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+
+  - name: "grup-sirketleri"
+    label: "Grup Şirketleri"
+    files:
+      - name: "companies"
+        label: "İştirak Listesi"
+        file: "content/companies.json"
+        fields:
+          - { name: "heading", label: "Başlık", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "intro", label: "Giriş", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - name: "items"
+            label: "İştirakler"
+            widget: "list"
+            fields:
+              - { name: "id", label: "Kimlik", widget: "string" }
+              - { name: "order", label: "Sıra", widget: "number", value_type: "int" }
+              - { name: "active", label: "Aktif", widget: "boolean", default: true }
+              - { name: "name", label: "Ad", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "slug", label: "URL", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "sector", label: "Sektör etiketi", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "sectorId", label: "Sektör id", widget: "string" }
+              - { name: "accent", label: "Vurgu rengi (hex)", widget: "string" }
+              - { name: "artStyle", label: "Sanat stili", widget: "select", options: ["wood", "homechem", "energy", "creative", "chem", "trade", "architecture", "group"] }
+              - { name: "promise", label: "Marka vaadi", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "summary", label: "Özet", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+              - { name: "about", label: "Hakkında", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+              - { name: "capabilities", label: "Uzmanlık alanları", widget: "list", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+              - { name: "website", label: "Web sitesi", widget: "string", required: false }
+              - { name: "email", label: "E-posta", widget: "string", required: false }
+              - { name: "phone", label: "Telefon", widget: "string", required: false }
+
+  - name: "site-ayarlari"
+    label: "Site Ayarları"
+    files:
+      - name: "site"
+        label: "Genel"
+        file: "content/site.json"
+        fields:
+          - { name: "name", label: "Marka adı", widget: "string" }
+          - { name: "legalName", label: "Yasal unvan", widget: "string" }
+          - { name: "domain", label: "Alan adı (https://...)", widget: "string" }
+          - { name: "tagline", label: "Slogan", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - { name: "subline", label: "Alt mesaj", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+          - { name: "description", label: "Site açıklaması (SEO)", widget: "object", fields: [{name: tr, label: TR, widget: text}, {name: en, label: EN, widget: text}] }
+          - name: "contact"
+            label: "İletişim"
+            widget: "object"
+            fields:
+              - { name: "email", label: "E-posta", widget: "string", required: false }
+              - { name: "phone", label: "Telefon", widget: "string", required: false }
+              - { name: "note", label: "Bilgi yoksa gösterilecek not", widget: "object", fields: [{name: tr, label: TR}, {name: en, label: EN}] }
+          - name: "social"
+            label: "Sosyal Medya"
+            widget: "object"
+            fields:
+              - { name: "linkedin", label: "LinkedIn", widget: "string", required: false }
+              - { name: "instagram", label: "Instagram", widget: "string", required: false }
+              - { name: "x", label: "X (Twitter)", widget: "string", required: false }
+              - { name: "youtube", label: "YouTube", widget: "string", required: false }
+          - name: "forms"
+            label: "Formlar"
+            widget: "object"
+            fields:
+              - { name: "endpoint", label: "Gönderim uç noktası (URL)", widget: "string", required: false }
+              - { name: "note", label: "Not", widget: "string", required: false }
+          - name: "analytics"
+            label: "Analitik"
+            widget: "object"
+            fields:
+              - { name: "gtagId", label: "GA4 ölçüm kimliği", widget: "string", required: false }
+              - { name: "note", label: "Not", widget: "string", required: false }
+          - { name: "searchConsoleVerification", label: "Search Console doğrulama kodu", widget: "string", required: false }
+          - { name: "draftMode", label: "Taslak modu", widget: "boolean" }

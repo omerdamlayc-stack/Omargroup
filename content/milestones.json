@@ -1,0 +1,20 @@
+{
+  "heading": { "tr": "Tarihçe ve Kilometre Taşları", "en": "History & Milestones" },
+  "intro": {
+    "tr": "OMAR GROUP'un yolculuğu; üretimle başlayan, tasarım, enerji, kimya ve uluslararası ticaretle genişleyen bir büyüme hikâyesidir.",
+    "en": "OMAR GROUP's journey is a story of growth — beginning with manufacturing and expanding into design, energy, chemicals and international trade."
+  },
+  "_usage": "Doğrulanmış tarih ve olaylar kesinleştikçe items dizisine eklenir: { year: '2015', title: {tr,en}, text: {tr,en}, draft: false }. draft:true kayıtlar yayınlanmaz.",
+  "note": {
+    "tr": "Kuruluş yılları ve kilometre taşları arşiv doğrulaması tamamlandığında bu sayfada yayınlanacaktır.",
+    "en": "Founding dates and milestones will be published here once archival verification is complete."
+  },
+  "items": [
+    {
+      "year": "",
+      "draft": true,
+      "title": { "tr": "Örnek kayıt — ilk üretim tesisi", "en": "Sample entry — first production facility" },
+      "text": { "tr": "Bu kayıt bir şablondur; year alanı doldurulup draft:false yapıldığında zaman çizelgesinde görünür.", "en": "This entry is a template; it appears on the timeline once year is filled in and draft is set to false." }
+    }
+  ]
+}

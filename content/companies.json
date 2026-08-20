@@ -1,0 +1,243 @@
+{
+  "heading": {
+    "tr": "Grup Şirketlerimiz",
+    "en": "Our Group Companies"
+  },
+  "intro": {
+    "tr": "Her biri kendi alanında uzmanlaşmış iştiraklerimiz, ortak değerler ve tek bir kurumsal vizyon altında birlikte çalışır.",
+    "en": "Each of our subsidiaries is a specialist in its own field — working together under shared values and a single corporate vision."
+  },
+  "items": [
+    {
+      "id": "omar-ahsap",
+      "order": 1,
+      "active": true,
+      "name": { "tr": "OMAR AHŞAP", "en": "OMAR WOOD" },
+      "slug": { "tr": "omar-ahsap", "en": "omar-wood" },
+      "sector": { "tr": "Mobilya ve Üretim", "en": "Furniture & Manufacturing" },
+      "sectorId": "furniture-manufacturing",
+      "accent": "#C08A5A",
+      "artStyle": "wood",
+      "promise": {
+        "tr": "Üretim gücünü tasarım ve işlevsellikle buluşturan mobilya çözümleri.",
+        "en": "Furniture solutions that unite manufacturing strength with design and function."
+      },
+      "summary": {
+        "tr": "Mobilya üretimi, okul ve ofis mobilyaları, özel üretim mobilyalar, mutfak, iç mekân uygulamaları ve proje bazlı üretim çözümleri.",
+        "en": "Furniture manufacturing, school and office furniture, custom-made furniture, kitchens, interior applications and project-based production solutions."
+      },
+      "about": {
+        "tr": "OMAR AHŞAP; modern üretim hattı, malzeme bilgisi ve proje deneyimiyle mobilyayı yalnızca bir ürün olarak değil, mekânın işlevini ve karakterini belirleyen bir bütün olarak ele alır. Seri üretimden özel tasarım uygulamalara kadar her ölçekte, çizimden montaja uzanan uçtan uca bir üretim disipliniyle çalışır.",
+        "en": "OMAR WOOD approaches furniture not merely as a product but as an integral element that defines the function and character of a space — combining a modern production line, material expertise and project experience. From serial production to bespoke applications, it operates with an end-to-end manufacturing discipline that runs from drawing to installation."
+      },
+      "capabilities": [
+        { "tr": "Okul ve eğitim kurumu mobilyaları", "en": "School and educational institution furniture" },
+        { "tr": "Ofis ve çalışma alanı mobilyaları", "en": "Office and workspace furniture" },
+        { "tr": "Özel üretim ve butik mobilya", "en": "Custom-made and bespoke furniture" },
+        { "tr": "Mutfak ve iç mekân uygulamaları", "en": "Kitchen and interior applications" },
+        { "tr": "Proje bazlı sözleşmeli üretim", "en": "Project-based contract manufacturing" },
+        { "tr": "CNC destekli hassas üretim ve montaj", "en": "CNC-assisted precision manufacturing and assembly" }
+      ],
+      "website": "",
+      "email": "",
+      "phone": ""
+    },
+    {
+      "id": "odak-global",
+      "order": 2,
+      "active": true,
+      "name": { "tr": "ODAK GLOBAL", "en": "ODAK GLOBAL" },
+      "slug": { "tr": "odak-global", "en": "odak-global" },
+      "sector": { "tr": "Ev Kimyasalları", "en": "Home Care Chemicals" },
+      "sectorId": "chemicals",
+      "accent": "#5FB0A5",
+      "artStyle": "homechem",
+      "promise": {
+        "tr": "Günlük yaşam için güvenilir, etkili ve yenilikçi kimyasal ürünler.",
+        "en": "Reliable, effective and innovative chemical products for everyday life."
+      },
+      "summary": {
+        "tr": "Ev kimyasalları, temizlik ve bakım ürünlerinin geliştirilmesi, üretimi, markalaştırılması ve ulusal/uluslararası pazarlara sunulması.",
+        "en": "Development, production, branding and distribution of home care, cleaning and maintenance products for national and international markets."
+      },
+      "about": {
+        "tr": "ODAK GLOBAL; formülasyondan ambalaja, üretimden markalaşmaya uzanan bütünleşik bir yaklaşımla ev bakım ürünleri geliştirir. Kalite ve güvenlik standartlarını merkezine alan üretim anlayışıyla hem kendi markalarını büyütür hem de iş ortakları için özel üretim çözümleri sunar.",
+        "en": "ODAK GLOBAL develops home care products through an integrated approach spanning formulation, packaging, production and branding. With a manufacturing philosophy centred on quality and safety standards, it grows its own brands while offering private-label production solutions for business partners."
+      },
+      "capabilities": [
+        { "tr": "Temizlik ve bakım ürünleri geliştirme", "en": "Cleaning and care product development" },
+        { "tr": "Formülasyon ve ürün güvenliği", "en": "Formulation and product safety" },
+        { "tr": "Fason ve özel etiket (private label) üretim", "en": "Contract and private-label manufacturing" },
+        { "tr": "Marka geliştirme ve pazarlama", "en": "Brand development and marketing" },
+        { "tr": "Ulusal ve uluslararası dağıtım", "en": "National and international distribution" }
+      ],
+      "website": "",
+      "email": "",
+      "phone": ""
+    },
+    {
+      "id": "omar-elektrik",
+      "order": 3,
+      "active": true,
+      "name": { "tr": "OMAR ELEKTRİK", "en": "OMAR ELEKTRİK" },
+      "slug": { "tr": "omar-elektrik", "en": "omar-elektrik" },
+      "sector": { "tr": "Elektrik ve Enerji", "en": "Electrical & Energy" },
+      "sectorId": "electrical-energy",
+      "accent": "#5E9ED6",
+      "artStyle": "energy",
+      "promise": {
+        "tr": "Güvenli altyapı, güçlü mühendislik, sürdürülebilir enerji.",
+        "en": "Safe infrastructure, strong engineering, sustainable energy."
+      },
+      "summary": {
+        "tr": "Konut, ticari alan, sanayi tesisi ve kamu projelerine yönelik elektrik altyapısı, taahhüt, uygulama, otomasyon ve enerji çözümleri.",
+        "en": "Electrical infrastructure, contracting, implementation, automation and energy solutions for residential, commercial, industrial and public projects."
+      },
+      "about": {
+        "tr": "OMAR ELEKTRİK; projelendirmeden devreye almaya kadar elektrik altyapısının tüm aşamalarında mühendislik disipliniyle çalışır. Konuttan sanayi tesisine uzanan geniş bir yelpazede güvenliği, sürekliliği ve enerji verimliliğini önceliklendiren çözümler üretir.",
+        "en": "OMAR ELEKTRİK works with engineering discipline across every phase of electrical infrastructure, from design to commissioning. Across a broad spectrum — from residential buildings to industrial facilities — it delivers solutions that prioritise safety, continuity and energy efficiency."
+      },
+      "capabilities": [
+        { "tr": "Elektrik taahhüt ve uygulama", "en": "Electrical contracting and implementation" },
+        { "tr": "Sanayi tesisi elektrik altyapısı", "en": "Industrial facility electrical infrastructure" },
+        { "tr": "Otomasyon ve zayıf akım sistemleri", "en": "Automation and low-voltage systems" },
+        { "tr": "Enerji verimliliği çözümleri", "en": "Energy efficiency solutions" },
+        { "tr": "Bakım ve işletme desteği", "en": "Maintenance and operations support" }
+      ],
+      "website": "",
+      "email": "",
+      "phone": ""
+    },
+    {
+      "id": "omar-ajans",
+      "order": 4,
+      "active": true,
+      "name": { "tr": "OMAR AJANS", "en": "OMAR AJANS" },
+      "slug": { "tr": "omar-ajans", "en": "omar-ajans" },
+      "sector": { "tr": "İletişim ve Marka Yönetimi", "en": "Communications & Brand Management" },
+      "sectorId": "media-brand",
+      "accent": "#C77B96",
+      "artStyle": "creative",
+      "promise": {
+        "tr": "Markaları görünür, güçlü ve değerli hâle getiren yaratıcı iletişim.",
+        "en": "Creative communication that makes brands visible, strong and valuable."
+      },
+      "summary": {
+        "tr": "Marka stratejisi, kurumsal kimlik, dijital iletişim, sosyal medya, reklam, içerik üretimi ve yaratıcı tasarım hizmetleri.",
+        "en": "Brand strategy, corporate identity, digital communication, social media, advertising, content production and creative design services."
+      },
+      "about": {
+        "tr": "OMAR AJANS; stratejiyle yaratıcılığı aynı masada buluşturur. Markaların kimliğini, dilini ve görünürlüğünü bütüncül bir yaklaşımla tasarlar; dijitalden geleneksele tüm kanallarda tutarlı ve ölçülebilir iletişim yönetir.",
+        "en": "OMAR AJANS brings strategy and creativity to the same table. It designs the identity, voice and visibility of brands with a holistic approach, managing consistent and measurable communication across every channel, from digital to traditional."
+      },
+      "capabilities": [
+        { "tr": "Marka stratejisi ve konumlandırma", "en": "Brand strategy and positioning" },
+        { "tr": "Kurumsal kimlik ve tasarım", "en": "Corporate identity and design" },
+        { "tr": "Dijital iletişim ve sosyal medya yönetimi", "en": "Digital communication and social media management" },
+        { "tr": "Reklam ve kampanya yönetimi", "en": "Advertising and campaign management" },
+        { "tr": "İçerik üretimi ve prodüksiyon", "en": "Content production" }
+      ],
+      "website": "",
+      "email": "",
+      "phone": ""
+    },
+    {
+      "id": "art-kimya",
+      "order": 5,
+      "active": true,
+      "name": { "tr": "ART KİMYA", "en": "ART KİMYA" },
+      "slug": { "tr": "art-kimya", "en": "art-kimya" },
+      "sector": { "tr": "Endüstriyel Kimya", "en": "Industrial Chemicals" },
+      "sectorId": "chemicals",
+      "accent": "#63A583",
+      "artStyle": "chem",
+      "promise": {
+        "tr": "Bilim, tecrübe ve teknolojiyle geliştirilen endüstriyel çözümler.",
+        "en": "Industrial solutions developed with science, experience and technology."
+      },
+      "summary": {
+        "tr": "Endüstriyel kimyasallar, özel formülasyonlar, yapı ve enerji sektörlerine yönelik teknik kimyasal çözümler.",
+        "en": "Industrial chemicals, special formulations, and technical chemical solutions for the construction and energy sectors."
+      },
+      "about": {
+        "tr": "ART KİMYA; endüstrinin ihtiyaç duyduğu teknik kimyasal çözümleri, laboratuvar disiplini ve saha deneyimiyle geliştirir. Yapıdan enerjiye farklı sektörler için özel formülasyonlar üretir; performansı, tutarlılığı ve iş güvenliğini aynı anda gözetir.",
+        "en": "ART KİMYA develops the technical chemical solutions industry needs, combining laboratory discipline with field experience. It produces special formulations for sectors from construction to energy, attending equally to performance, consistency and occupational safety."
+      },
+      "capabilities": [
+        { "tr": "Endüstriyel kimyasal üretimi", "en": "Industrial chemical production" },
+        { "tr": "Özel formülasyon geliştirme", "en": "Special formulation development" },
+        { "tr": "Yapı kimyasalları", "en": "Construction chemicals" },
+        { "tr": "Enerji sektörüne yönelik teknik çözümler", "en": "Technical solutions for the energy sector" },
+        { "tr": "Teknik danışmanlık ve uygulama desteği", "en": "Technical consultancy and application support" }
+      ],
+      "website": "",
+      "email": "",
+      "phone": ""
+    },
+    {
+      "id": "omar-tradeco",
+      "order": 6,
+      "active": true,
+      "name": { "tr": "OMAR TRADECO", "en": "OMAR TRADECO" },
+      "slug": { "tr": "omar-tradeco", "en": "omar-tradeco" },
+      "sector": { "tr": "Uluslararası Ticaret", "en": "International Trade" },
+      "sectorId": "international-trade",
+      "accent": "#7E8FC9",
+      "artStyle": "trade",
+      "promise": {
+        "tr": "Yerel üretimi küresel pazarlarla buluşturan ticaret ağı.",
+        "en": "A trade network connecting local production with global markets."
+      },
+      "summary": {
+        "tr": "Uluslararası ticaret, ihracat, ithalat, pazar araştırması, tedarik ve yatırım geliştirme hizmetleri.",
+        "en": "International trade, export, import, market research, sourcing and investment development services."
+      },
+      "about": {
+        "tr": "OMAR TRADECO; grubun üretim gücünü ve iş ortaklarının ürünlerini uluslararası pazarlara taşır. Pazar araştırmasından lojistiğe, tedarik yönetiminden yatırım geliştirmeye uzanan hizmetleriyle sınır ötesi ticaretin güvenilir bir ortağıdır.",
+        "en": "OMAR TRADECO carries the group's production strength and its partners' products to international markets. With services spanning market research, logistics, supply management and investment development, it is a reliable partner in cross-border trade."
+      },
+      "capabilities": [
+        { "tr": "İhracat ve ithalat yönetimi", "en": "Export and import management" },
+        { "tr": "Pazar araştırması ve giriş stratejisi", "en": "Market research and entry strategy" },
+        { "tr": "Tedarik zinciri ve kaynak yönetimi", "en": "Supply chain and sourcing management" },
+        { "tr": "Yatırım geliştirme", "en": "Investment development" },
+        { "tr": "Uluslararası iş geliştirme ve temsilcilik", "en": "International business development and representation" }
+      ],
+      "website": "",
+      "email": "",
+      "phone": ""
+    },
+    {
+      "id": "omart-design",
+      "order": 7,
+      "active": true,
+      "name": { "tr": "OMART DESIGN", "en": "OMART DESIGN" },
+      "slug": { "tr": "omart-design", "en": "omart-design" },
+      "sector": { "tr": "Mimari ve İç Mekân", "en": "Architecture & Interiors" },
+      "sectorId": "architecture-interiors",
+      "accent": "#B7A98E",
+      "artStyle": "architecture",
+      "promise": {
+        "tr": "Fikirleri yaşanabilir ve değerli mekânlara dönüştüren tasarım.",
+        "en": "Design that turns ideas into liveable, valuable spaces."
+      },
+      "summary": {
+        "tr": "Mimari tasarım, iç mimarlık, proje geliştirme, uygulama ve anahtar teslim mekân çözümleri.",
+        "en": "Architectural design, interior architecture, project development, implementation and turnkey space solutions."
+      },
+      "about": {
+        "tr": "OMART DESIGN; mimari tasarımı, iç mimarlığı ve uygulamayı tek bir disiplin altında birleştirir. Konseptten anahtar teslime uzanan süreçte mekânın işlevini, estetiğini ve değerini birlikte kurgular; grubun üretim kabiliyetiyle tasarımı hayata geçirir.",
+        "en": "OMART DESIGN unites architectural design, interior architecture and implementation under a single discipline. From concept to turnkey delivery, it shapes the function, aesthetics and value of a space together — bringing design to life through the group's manufacturing capability."
+      },
+      "capabilities": [
+        { "tr": "Mimari tasarım ve konsept geliştirme", "en": "Architectural design and concept development" },
+        { "tr": "İç mimarlık ve mekân tasarımı", "en": "Interior architecture and spatial design" },
+        { "tr": "Proje geliştirme ve yönetim", "en": "Project development and management" },
+        { "tr": "Uygulama ve anahtar teslim çözümler", "en": "Implementation and turnkey solutions" }
+      ],
+      "website": "",
+      "email": "",
+      "phone": ""
+    }
+  ]
+}

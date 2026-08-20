@@ -1,0 +1,73 @@
+{
+  "heading": { "tr": "Sürdürülebilirlik ve Değerler", "en": "Sustainability & Values" },
+  "intro": {
+    "tr": "Değerlerimiz birer slogan değil; iş yapış biçimimizi belirleyen taahhütlerdir. Her biri için ölçülebilir hedefler ve projeler bu sayfada yayınlanacaktır.",
+    "en": "Our values are not slogans; they are commitments that define how we work. Measurable targets and projects for each will be published on this page."
+  },
+  "_usage": "Her değere metrics dizisi ekleyebilirsiniz: { label: {tr,en}, value: '...', year: 2026 }. metrics boşsa 'ölçülebilir hedefler hazırlanıyor' durumu gösterilir.",
+  "items": [
+    {
+      "id": "trust",
+      "title": { "tr": "Güven", "en": "Trust" },
+      "text": {
+        "tr": "Verdiğimiz sözü tutarız. İş ortaklarımızla, çalışanlarımızla ve topluma karşı ilişkilerimizin temeli şeffaflık ve tutarlılıktır.",
+        "en": "We keep our word. Transparency and consistency form the basis of our relationships with partners, employees and society."
+      },
+      "metrics": []
+    },
+    {
+      "id": "quality",
+      "title": { "tr": "Kalite", "en": "Quality" },
+      "text": {
+        "tr": "Kaliteyi son kontrolde değil, sürecin her adımında kurarız. Malzemeden işçiliğe, tasarımdan teslimata aynı standardı gözetiriz.",
+        "en": "We build quality into every step of the process, not just the final inspection — the same standard from material to workmanship, design to delivery."
+      },
+      "metrics": []
+    },
+    {
+      "id": "innovation",
+      "title": { "tr": "Yenilikçilik", "en": "Innovation" },
+      "text": {
+        "tr": "Üretim yöntemlerimizi, ürünlerimizi ve iş modellerimizi sürekli geliştiririz. Yeni teknolojilere yatırım yapmaktan çekinmeyiz.",
+        "en": "We continuously improve our production methods, products and business models, and we invest in new technologies."
+      },
+      "metrics": []
+    },
+    {
+      "id": "sustainability",
+      "title": { "tr": "Sürdürülebilirlik", "en": "Sustainability" },
+      "text": {
+        "tr": "Kaynakları verimli kullanmayı, atığı azaltmayı ve uzun ömürlü ürünler üretmeyi sorumluluğumuz olarak görürüz. Çevresel etki hedeflerimizi ölçülebilir biçimde paylaşacağız.",
+        "en": "We see it as our responsibility to use resources efficiently, reduce waste and manufacture long-lasting products. We will publish our environmental targets in measurable terms."
+      },
+      "metrics": []
+    },
+    {
+      "id": "partnership",
+      "title": { "tr": "Uzun Vadeli İş Ortaklığı", "en": "Long-Term Partnership" },
+      "text": {
+        "tr": "Tek seferlik işler değil, yıllara yayılan iş birlikleri kurarız. Ortaklarımızın büyümesini kendi büyümemizin parçası sayarız.",
+        "en": "We build collaborations that span years, not one-off transactions. Our partners' growth is part of our own."
+      },
+      "metrics": []
+    },
+    {
+      "id": "ethics",
+      "title": { "tr": "Etik Yönetim", "en": "Ethical Governance" },
+      "text": {
+        "tr": "Mevzuata tam uyum asgari standardımızdır. Adil rekabete, çalışan haklarına ve iş etiğine tavizsiz bağlıyız.",
+        "en": "Full regulatory compliance is our minimum standard. We are uncompromising on fair competition, employee rights and business ethics."
+      },
+      "metrics": []
+    },
+    {
+      "id": "standards",
+      "title": { "tr": "Uluslararası Standartlar", "en": "International Standards" },
+      "text": {
+        "tr": "Üretimde, yönetimde ve raporlamada uluslararası standartları esas alırız; belgelendirme süreçlerimizi bu sayfada paylaşacağız.",
+        "en": "We base our production, management and reporting on international standards, and will share our certification processes on this page."
+      },
+      "metrics": []
+    }
+  ]
+}

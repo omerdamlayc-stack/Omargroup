@@ -1,0 +1,41 @@
+{
+  "name": "OMAR GROUP",
+  "legalName": "Omar Group",
+  "domain": "https://www.omargroup.com.tr",
+  "tagline": {
+    "tr": "Farklı Sektörler. Tek Vizyon. Güçlü Gelecek.",
+    "en": "Different Sectors. One Vision. A Strong Future."
+  },
+  "subline": {
+    "tr": "Üretimden teknolojiye, tasarımdan uluslararası ticarete uzanan yapımızla geleceğin değerlerini bugünden inşa ediyoruz.",
+    "en": "From manufacturing to technology, from design to international trade — we build tomorrow's values today."
+  },
+  "description": {
+    "tr": "OMAR GROUP; üretim, mobilya, mimari tasarım, elektrik ve enerji, kimya, uluslararası ticaret ile iletişim ve marka yönetimi alanlarında faaliyet gösteren çok sektörlü bir şirketler grubudur.",
+    "en": "OMAR GROUP is a multi-sector group of companies operating in manufacturing, furniture, architectural design, electrical and energy applications, chemicals, international trade, and communications and brand management."
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "note": {
+      "tr": "İletişim bilgileri doğrulama sürecindedir ve kısa süre içinde yayınlanacaktır.",
+      "en": "Contact details are being verified and will be published shortly."
+    }
+  },
+  "social": {
+    "linkedin": "",
+    "instagram": "",
+    "x": "",
+    "youtube": ""
+  },
+  "forms": {
+    "endpoint": "",
+    "note": "Form gönderim uç noktası (ör. kendi API'niz veya bir form servisi). Boş bırakılırsa formlar istemci tarafında doğrulanır ve gönderim devre dışı bilgilendirmesi gösterilir."
+  },
+  "analytics": {
+    "gtagId": "",
+    "note": "Google Analytics / GA4 ölçüm kimliği. Boşsa hiçbir analitik betiği yüklenmez. Yüklenmesi çerez onayına (analitik kategorisi) bağlıdır."
+  },
+  "searchConsoleVerification": "",
+  "draftMode": true
+}

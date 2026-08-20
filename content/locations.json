@@ -1,0 +1,98 @@
+{
+  "heading": {
+    "tr": "Küresel Varlık",
+    "en": "Global Presence"
+  },
+  "message": {
+    "tr": "Yerel üretim gücümüzü uluslararası bağlantılarımızla birleştiriyoruz.",
+    "en": "We combine our local production strength with our international connections."
+  },
+  "_usage": "Yeni ofis eklemek için items dizisine kayıt ekleyin. lat/lon harita işaretleri için kullanılır. address/phone/email boş bırakılırsa sitede 'bilgi eklenecek' durumu gösterilir; verified:false olan kayıtlar haritada 'doğrulama sürecinde' olarak işaretlenmez, yalnızca detayları gizlenir.",
+  "items": [
+    {
+      "id": "istanbul",
+      "order": 1,
+      "active": true,
+      "type": "hq",
+      "city": {
+        "tr": "İstanbul",
+        "en": "Istanbul"
+      },
+      "country": {
+        "tr": "Türkiye",
+        "en": "Türkiye"
+      },
+      "role": {
+        "tr": "Grup Merkezi",
+        "en": "Group Headquarters"
+      },
+      "lat": 41.01,
+      "lon": 28.98,
+      "address": "",
+      "phone": "",
+      "email": "",
+      "verified": true,
+      "labelAnchor": "start",
+      "labelDy": -14
+    },
+    {
+      "id": "corlu",
+      "order": 2,
+      "active": true,
+      "type": "production",
+      "city": {
+        "tr": "Tekirdağ / Çorlu",
+        "en": "Tekirdağ / Çorlu"
+      },
+      "country": {
+        "tr": "Türkiye",
+        "en": "Türkiye"
+      },
+      "role": {
+        "tr": "Üretim Operasyonları",
+        "en": "Production Operations"
+      },
+      "lat": 41.16,
+      "lon": 27.8,
+      "address": "",
+      "phone": "",
+      "email": "",
+      "verified": true,
+      "labelAnchor": "end",
+      "labelDy": 34
+    },
+    {
+      "id": "zurich",
+      "order": 3,
+      "active": true,
+      "type": "office",
+      "city": {
+        "tr": "Zürih",
+        "en": "Zurich"
+      },
+      "country": {
+        "tr": "İsviçre",
+        "en": "Switzerland"
+      },
+      "role": {
+        "tr": "Uluslararası Ofis",
+        "en": "International Office"
+      },
+      "lat": 47.37,
+      "lon": 8.54,
+      "address": "",
+      "phone": "",
+      "email": "",
+      "verified": true,
+      "labelAnchor": "start",
+      "labelDy": -14
+    }
+  ],
+  "markets": {
+    "note": {
+      "tr": "Faaliyet gösterilen pazarların listesi doğrulama sürecindedir.",
+      "en": "The list of markets served is being verified."
+    },
+    "items": []
+  }
+}

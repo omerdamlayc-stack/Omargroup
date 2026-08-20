@@ -1,0 +1,161 @@
+{
+  "_note": "Bu metinler TASLAKTIR. Yayına alınmadan önce hukuk danışmanınız tarafından şirket unvanı, adres, veri envanteri ve süreçlere göre gözden geçirilmelidir. [ŞİRKET UNVANI] ve [ADRES] alanlarını doldurun.",
+  "docs": [
+    {
+      "id": "kvkk",
+      "slug": { "tr": "kvkk", "en": "legal/kvkk" },
+      "title": { "tr": "KVKK Politikası", "en": "Personal Data Protection (KVKK) Policy" },
+      "draft": true,
+      "sections": [
+        {
+          "h": { "tr": "Amaç ve Kapsam", "en": "Purpose and Scope" },
+          "p": [
+            {
+              "tr": "Bu politika; [ŞİRKET UNVANI] ve OMAR GROUP bünyesindeki grup şirketlerinin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") kapsamındaki yükümlülüklerini yerine getirmek üzere benimsediği ilke ve esasları düzenler.",
+              "en": "This policy sets out the principles adopted by [COMPANY NAME] and the group companies within OMAR GROUP to fulfil their obligations under Turkish Law No. 6698 on the Protection of Personal Data (\"KVKK\")."
+            },
+            {
+              "tr": "Politika; çalışanlarımızın, iş ortaklarımızın, tedarikçilerimizin, ziyaretçilerimizin ve web sitemizi kullanan kişilerin kişisel verilerinin işlenmesine ilişkin tüm süreçleri kapsar.",
+              "en": "The policy covers all processes relating to the personal data of our employees, business partners, suppliers, visitors and users of our website."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "Kişisel Verilerin İşlenme İlkeleri", "en": "Principles for Processing Personal Data" },
+          "p": [
+            {
+              "tr": "Kişisel veriler; hukuka ve dürüstlük kurallarına uygun, doğru ve güncel olarak, belirli, açık ve meşru amaçlar için, amaçla bağlantılı, sınırlı ve ölçülü biçimde ve ilgili mevzuatta öngörülen veya işlendikleri amaç için gerekli olan süre kadar muhafaza edilerek işlenir.",
+              "en": "Personal data is processed lawfully and fairly; kept accurate and up to date; collected for specified, explicit and legitimate purposes; limited to what is necessary; and retained only for the period required by legislation or by the purpose of processing."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "İlgili Kişinin Hakları", "en": "Rights of the Data Subject" },
+          "p": [
+            {
+              "tr": "KVKK'nın 11. maddesi uyarınca ilgili kişiler; kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme haklarına sahiptir.",
+              "en": "Under Article 11 of the KVKK, data subjects have the right to learn whether their personal data is processed, to request information about such processing, to learn its purpose, to know the third parties to whom data is transferred domestically or abroad, and to request correction, deletion or destruction of their data."
+            },
+            {
+              "tr": "Başvurular, iletişim sayfamızdaki kanallar üzerinden veya [ADRES] adresine yazılı olarak iletilebilir.",
+              "en": "Requests may be submitted via the channels on our contact page or in writing to [ADDRESS]."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "slug": { "tr": "gizlilik-politikasi", "en": "legal/privacy-policy" },
+      "title": { "tr": "Gizlilik Politikası", "en": "Privacy Policy" },
+      "draft": true,
+      "sections": [
+        {
+          "h": { "tr": "Genel", "en": "General" },
+          "p": [
+            {
+              "tr": "OMAR GROUP web sitesini ziyaret ettiğinizde gizliliğinize saygı gösteririz. Bu politika; hangi verilerin, hangi amaçlarla ve hangi hukuki sebeplere dayanarak işlendiğini açıklar.",
+              "en": "We respect your privacy when you visit the OMAR GROUP website. This policy explains what data is processed, for what purposes and on what legal grounds."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "İşlenen Veriler", "en": "Data We Process" },
+          "p": [
+            {
+              "tr": "Web sitemiz üzerinden yalnızca; iletişim ve başvuru formlarında paylaştığınız bilgiler (ad soyad, e-posta, telefon, mesaj içeriği) ile çerez tercihlerinize bağlı olarak anonim kullanım istatistikleri işlenir.",
+              "en": "Through our website we process only the information you share in contact and application forms (name, email, phone, message content) and, subject to your cookie preferences, anonymous usage statistics."
+            },
+            {
+              "tr": "Form verileri, talebinizin yanıtlanması ve başvurunuzun değerlendirilmesi amacıyla işlenir; üçüncü kişilerle pazarlama amaçlı paylaşılmaz.",
+              "en": "Form data is processed to respond to your enquiry and evaluate your application; it is not shared with third parties for marketing purposes."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "Veri Güvenliği", "en": "Data Security" },
+          "p": [
+            {
+              "tr": "Kişisel verilerin yetkisiz erişime, kaybolmaya veya değiştirilmeye karşı korunması için uygun teknik ve idari tedbirler uygulanır.",
+              "en": "Appropriate technical and organisational measures are applied to protect personal data against unauthorised access, loss or alteration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "slug": { "tr": "cerez-politikasi", "en": "legal/cookie-policy" },
+      "title": { "tr": "Çerez Politikası", "en": "Cookie Policy" },
+      "draft": true,
+      "sections": [
+        {
+          "h": { "tr": "Çerez Nedir?", "en": "What Are Cookies?" },
+          "p": [
+            {
+              "tr": "Çerezler, ziyaret ettiğiniz web siteleri tarafından tarayıcınıza kaydedilen küçük metin dosyalarıdır. Sitenin çalışması, tercihlerin hatırlanması ve kullanımın ölçülmesi için kullanılır.",
+              "en": "Cookies are small text files stored in your browser by the websites you visit. They are used for site functionality, remembering preferences and measuring usage."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "Kullandığımız Çerezler", "en": "Cookies We Use" },
+          "p": [
+            {
+              "tr": "Zorunlu çerezler: Sitenin temel işlevleri ve çerez tercihlerinizin saklanması için gereklidir; onaya tabi değildir. Analitik çerezler: Yalnızca açık onayınızla etkinleşir ve site kullanımını anonim olarak ölçer. Pazarlama çerezleri: Yalnızca açık onayınızla etkinleşir.",
+              "en": "Essential cookies: required for core site functions and for storing your cookie preferences; not subject to consent. Analytics cookies: activated only with your explicit consent, measuring site usage anonymously. Marketing cookies: activated only with your explicit consent."
+            },
+            {
+              "tr": "Tercihlerinizi dilediğiniz zaman sayfa altındaki \"Çerez Tercihleri\" bağlantısından değiştirebilirsiniz.",
+              "en": "You can change your preferences at any time via the \"Cookie Preferences\" link in the footer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "disclosure",
+      "slug": { "tr": "aydinlatma-metni", "en": "legal/kvkk-disclosure" },
+      "title": { "tr": "Aydınlatma Metni", "en": "Privacy Notice (KVKK Disclosure)" },
+      "draft": true,
+      "sections": [
+        {
+          "h": { "tr": "Veri Sorumlusu", "en": "Data Controller" },
+          "p": [
+            {
+              "tr": "6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca kişisel verileriniz; veri sorumlusu sıfatıyla [ŞİRKET UNVANI] tarafından aşağıda açıklanan kapsamda işlenebilecektir.",
+              "en": "Under Law No. 6698 on the Protection of Personal Data, your personal data may be processed by [COMPANY NAME] as data controller, within the scope described below."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "İşleme Amaçları ve Hukuki Sebep", "en": "Purposes and Legal Basis" },
+          "p": [
+            {
+              "tr": "Web sitemizdeki formlar aracılığıyla paylaştığınız kişisel veriler; talebinizin yanıtlanması, başvurunuzun değerlendirilmesi, iş ve tedarikçi ilişkilerinin yürütülmesi amaçlarıyla; KVKK m.5/2 kapsamındaki sözleşmenin kurulması ve meşru menfaat hukuki sebeplerine, gerekli hâllerde açık rızanıza dayanılarak işlenir.",
+              "en": "Personal data you share through the forms on our website is processed to respond to your enquiry, evaluate your application and manage business and supplier relationships — on the legal bases of establishing a contract and legitimate interest under Article 5/2 of the KVKK, and where required, your explicit consent."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "Saklama ve Aktarım", "en": "Retention and Transfers" },
+          "p": [
+            {
+              "tr": "Verileriniz, ilgili mevzuatta öngörülen süreler boyunca saklanır; yalnızca talebinizin gerektirdiği ölçüde ilgili grup şirketiyle paylaşılabilir ve pazarlama amacıyla üçüncü kişilere aktarılmaz.",
+              "en": "Your data is retained for the periods required by legislation, may be shared with the relevant group company only to the extent your enquiry requires, and is not transferred to third parties for marketing purposes."
+            }
+          ]
+        },
+        {
+          "h": { "tr": "Haklarınız", "en": "Your Rights" },
+          "p": [
+            {
+              "tr": "KVKK'nın 11. maddesindeki haklarınızı kullanmak için iletişim sayfamızdaki kanallardan bize ulaşabilirsiniz.",
+              "en": "To exercise your rights under Article 11 of the KVKK, you can reach us through the channels on our contact page."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

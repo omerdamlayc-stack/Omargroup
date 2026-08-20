@@ -1,0 +1,32 @@
+{
+  "heading": { "tr": "Haberler ve Gelişmeler", "en": "News & Updates" },
+  "intro": {
+    "tr": "Yeni yatırımlar, iş birlikleri, projeler ve grup şirketlerimizden gelişmeler.",
+    "en": "New investments, collaborations, projects and updates from our group companies."
+  },
+  "empty": {
+    "tr": "Haber merkezi hazırlanıyor. Grup şirketlerimizden gelişmeler, yatırım duyuruları ve fuar haberleri bu alanda yayınlanacaktır.",
+    "en": "Our newsroom is being prepared. Updates from our group companies, investment announcements and trade fair news will be published here."
+  },
+  "_usage": "Yeni haber: items dizisine kayıt ekleyin, date alanını YYYY-MM-DD verin ve draft:false yapın. category: yatirim | is-birligi | proje | fuar | ihracat | kurumsal.",
+  "items": [
+    {
+      "id": "ornek-haber",
+      "draft": true,
+      "slug": { "tr": "ornek-haber", "en": "sample-news" },
+      "date": "2026-01-01",
+      "category": "kurumsal",
+      "company": "",
+      "title": { "tr": "Örnek Haber Şablonu", "en": "Sample News Template" },
+      "excerpt": {
+        "tr": "Haberin liste görünümünde çıkacak kısa özeti. Bu kayıt bir şablondur; draft:false yapıldığında yayınlanır.",
+        "en": "Short summary shown in the list view. This entry is a template; it is published once draft is set to false."
+      },
+      "body": {
+        "tr": "Haber metni paragrafları.",
+        "en": "News body paragraphs."
+      },
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "about": {
+    "kicker": { "tr": "Kurumsal", "en": "Corporate" },
+    "title": { "tr": "Hakkımızda", "en": "About Us" },
+    "lead": {
+      "tr": "OMAR GROUP; üretim, mobilya, mimari tasarım, elektrik ve enerji, kimya, uluslararası ticaret ile iletişim ve marka yönetimi alanlarında faaliyet gösteren çok sektörlü bir şirketler grubudur.",
+      "en": "OMAR GROUP is a multi-sector group of companies operating in manufacturing, furniture, architectural design, electrical and energy applications, chemicals, international trade, and communications and brand management."
+    },
+    "body": [
+      {
+        "tr": "Grubumuzun temel gücü; farklı sektörlerdeki uzmanlığını, üretim kabiliyetini, uluslararası iş ağını ve proje geliştirme deneyimini tek bir kurumsal vizyon altında birleştirmesidir. Her iştirakimiz kendi alanında bağımsız bir uzmanlık taşır; birlikte ise tasarımdan üretime, altyapıdan ticarete uzanan bütünleşik bir değer zinciri oluştururlar.",
+        "en": "Our group's core strength is its ability to unite sector-specific expertise, manufacturing capability, an international business network and project development experience under a single corporate vision. Each subsidiary carries independent expertise in its own field; together, they form an integrated value chain reaching from design to production, from infrastructure to trade."
+      },
+      {
+        "tr": "İstanbul'daki grup merkezimiz, Tekirdağ/Çorlu'daki üretim operasyonlarımız ve Zürih'teki uluslararası ofisimizle; yerel üretim gücünü küresel bağlantılarla buluşturan bir yapıda çalışıyoruz.",
+        "en": "With our group headquarters in Istanbul, production operations in Tekirdağ/Çorlu and an international office in Zurich, we operate through a structure that connects local production strength with global reach."
+      },
+      {
+        "tr": "Büyümeyi kısa vadeli fırsatlar üzerinden değil; kalıcı iş ortaklıkları, sürdürülebilir üretim ve uzun vadeli yatırımlar üzerinden tanımlıyoruz.",
+        "en": "We define growth not through short-term opportunities, but through lasting partnerships, sustainable production and long-term investment."
+      }
+    ]
+  },
+  "governance": {
+    "kicker": { "tr": "Kurumsal", "en": "Corporate" },
+    "title": { "tr": "Yönetim Yaklaşımı", "en": "Governance Approach" },
+    "lead": {
+      "tr": "OMAR GROUP'ta yönetim; merkezî vizyon ile iştirak düzeyinde operasyonel özerkliğin dengesine dayanır.",
+      "en": "Governance at OMAR GROUP rests on the balance between central vision and operational autonomy at subsidiary level."
+    },
+    "principles": [
+      {
+        "title": { "tr": "Merkezî Vizyon, Yerinde Karar", "en": "Central Vision, Local Decisions" },
+        "text": {
+          "tr": "Strateji, finansal disiplin ve marka standartları grup merkezinde belirlenir; operasyonel kararlar, işi en iyi bilen iştirak yönetimlerinde kalır.",
+          "en": "Strategy, financial discipline and brand standards are set at group level; operational decisions remain with the subsidiary teams who know the business best."
+        }
+      },
+      {
+        "title": { "tr": "Şeffaflık ve Hesap Verebilirlik", "en": "Transparency & Accountability" },
+        "text": {
+          "tr": "Grup şirketleri düzenli raporlama, ortak denetim standartları ve açık performans hedefleriyle yönetilir.",
+          "en": "Group companies are managed through regular reporting, common audit standards and clear performance targets."
+        }
+      },
+      {
+        "title": { "tr": "Sinerji Yönetimi", "en": "Synergy Management" },
+        "text": {
+          "tr": "İştirakler arası iş birliği tesadüfe bırakılmaz; ortak projeler, tedarik ve bilgi paylaşımı grup seviyesinde koordine edilir.",
+          "en": "Collaboration between subsidiaries is not left to chance; joint projects, procurement and knowledge sharing are coordinated at group level."
+        }
+      },
+      {
+        "title": { "tr": "Risk ve Uyum", "en": "Risk & Compliance" },
+        "text": {
+          "tr": "Mevzuata tam uyum, iş güvenliği ve etik ilkeler tüm iştirakler için ortak ve tavizsiz standartlardır.",
+          "en": "Full regulatory compliance, occupational safety and ethical principles are shared, non-negotiable standards for every subsidiary."
+        }
+      }
+    ],
+    "note": {
+      "tr": "Yönetim kadrosu ve organizasyon şeması, kurumsal doğrulama tamamlandığında bu sayfada yayınlanacaktır.",
+      "en": "The management team and organisational chart will be published on this page once corporate verification is complete."
+    }
+  },
+  "vmv": {
+    "kicker": { "tr": "Kurumsal", "en": "Corporate" },
+    "title": { "tr": "Vizyon, Misyon ve Değerler", "en": "Vision, Mission & Values" },
+    "vision": {
+      "title": { "tr": "Vizyonumuz", "en": "Our Vision" },
+      "text": {
+        "tr": "Farklı sektörlerdeki uzmanlığını tek bir ekosistemde birleştiren; üretimi, tasarımı ve ticareti uluslararası ölçekte buluşturan, güvenilir bir bölgesel şirketler grubu olmak.",
+        "en": "To be a trusted regional group of companies that unites sector expertise in a single ecosystem — connecting manufacturing, design and trade on an international scale."
+      }
+    },
+    "mission": {
+      "title": { "tr": "Misyonumuz", "en": "Our Mission" },
+      "text": {
+        "tr": "İş ortaklarımız ve müşterilerimiz için kalıcı değer üretmek; çalışanlarımıza gelişim alanı açmak; faaliyet gösterdiğimiz her sektörde kaliteyi, güveni ve sürdürülebilirliği standart hâline getirmek.",
+        "en": "To create lasting value for our partners and customers, to open room for our people to grow, and to make quality, trust and sustainability the standard in every sector we operate in."
+      }
+    }
+  },
+  "sustainability": {
+    "kicker": { "tr": "Sorumluluk", "en": "Responsibility" },
+    "title": { "tr": "Sürdürülebilirlik", "en": "Sustainability" },
+    "lead": {
+      "tr": "Sürdürülebilirliği bir iletişim başlığı olarak değil; üretim, tasarım ve yönetim kararlarımızın süzgeci olarak görüyoruz.",
+      "en": "We treat sustainability not as a communications theme, but as the filter for our production, design and management decisions."
+    },
+    "pillars": [
+      {
+        "title": { "tr": "Verimli Üretim", "en": "Efficient Production" },
+        "text": {
+          "tr": "Malzeme verimliliği, atık azaltımı ve enerji yönetimi üretim planlamamızın parçasıdır. Tesis bazlı hedefler ve gerçekleşmeler doğrulandıkça bu sayfada paylaşılacaktır.",
+          "en": "Material efficiency, waste reduction and energy management are part of our production planning. Facility-level targets and results will be shared here as they are verified."
+        }
+      },
+      {
+        "title": { "tr": "Uzun Ömürlü Ürünler", "en": "Long-Lasting Products" },
+        "text": {
+          "tr": "Dayanıklılık ve onarılabilirlik, tasarım aşamasında başlar. Ürünlerimizin kullanım ömrünü uzatmak, çevresel etkiyi azaltmanın en doğrudan yoludur.",
+          "en": "Durability and repairability begin at the design stage. Extending the life of our products is the most direct way to reduce environmental impact."
+        }
+      },
+      {
+        "title": { "tr": "Sorumlu Tedarik", "en": "Responsible Sourcing" },
+        "text": {
+          "tr": "Tedarik zincirimizde yasal uyum, iş güvenliği ve çevresel sorumluluk kriterlerini gözetiyor; tedarikçilerimizle uzun vadeli ilişkiler kuruyoruz.",
+          "en": "Across our supply chain we apply criteria for legal compliance, occupational safety and environmental responsibility, building long-term relationships with our suppliers."
+        }
+      },
+      {
+        "title": { "tr": "İnsan ve Toplum", "en": "People & Community" },
+        "text": {
+          "tr": "Güvenli çalışma ortamı, adil istihdam ve yerel ekonomiye katkı; büyüme stratejimizin ayrılmaz parçalarıdır.",
+          "en": "A safe working environment, fair employment and contribution to the local economy are inseparable parts of our growth strategy."
+        }
+      }
+    ],
+    "reportNote": {
+      "tr": "Ölçülebilir sürdürülebilirlik hedefleri ve ilerleme raporları hazırlandıkça bu sayfada yayınlanacaktır.",
+      "en": "Measurable sustainability targets and progress reports will be published on this page as they are prepared."
+    }
+  },
+  "careers": {
+    "kicker": { "tr": "İnsan Kaynakları", "en": "People" },
+    "title": { "tr": "Kariyer", "en": "Careers" },
+    "lead": {
+      "tr": "Farklı sektörlerde üreten bir grupta çalışmak; tek bir işte değil, bir ekosistemde büyümek demektir.",
+      "en": "Working in a group that produces across different sectors means growing in an ecosystem, not just a job."
+    },
+    "body": [
+      {
+        "tr": "OMAR GROUP bünyesinde mobilya üretiminden kimyaya, mühendislikten yaratıcı iletişime uzanan geniş bir alanda kariyer fırsatları oluşur. Açık pozisyonlar yayınlandıkça bu sayfada listelenecektir.",
+        "en": "Career opportunities at OMAR GROUP span a broad range — from furniture manufacturing to chemicals, from engineering to creative communication. Open positions will be listed on this page as they are published."
+      },
+      {
+        "tr": "Aradığınız pozisyon şu anda açık değilse bile genel başvuru bırakabilirsiniz; başvurunuz ilgili iştirakin insan kaynakları süreçlerinde değerlendirilir.",
+        "en": "Even if the position you are looking for is not currently open, you can leave a general application; it will be considered within the relevant subsidiary's HR processes."
+      }
+    ],
+    "openRolesTitle": { "tr": "Açık Pozisyonlar", "en": "Open Positions" },
+    "openRolesEmpty": {
+      "tr": "Şu anda yayında açık pozisyon bulunmuyor. Genel başvuru formunu kullanabilirsiniz.",
+      "en": "There are no open positions at the moment. You are welcome to use the general application form."
+    },
+    "formTitle": { "tr": "Genel Başvuru", "en": "General Application" }
+  },
+  "suppliers": {
+    "kicker": { "tr": "Tedarik Zinciri", "en": "Supply Chain" },
+    "title": { "tr": "Tedarikçi Başvurusu", "en": "Supplier Application" },
+    "lead": {
+      "tr": "Üretim gücümüzü güvenilir tedarikçilerle birlikte büyütüyoruz.",
+      "en": "We grow our production strength together with reliable suppliers."
+    },
+    "body": [
+      {
+        "tr": "Hammadde, yarı mamul, ambalaj, lojistik ve hizmet kategorilerinde tedarikçi ağımızı genişletiyoruz. Başvurular; kalite standartları, teslimat güvenilirliği, mevzuata uyum ve sürdürülebilirlik kriterleri çerçevesinde değerlendirilir.",
+        "en": "We are expanding our supplier network across raw materials, semi-finished goods, packaging, logistics and services. Applications are evaluated against quality standards, delivery reliability, regulatory compliance and sustainability criteria."
+      }
+    ],
+    "formTitle": { "tr": "Başvuru Formu", "en": "Application Form" }
+  },
+  "partnership": {
+    "kicker": { "tr": "Büyüme", "en": "Growth" },
+    "title": { "tr": "İş Birliği ve Yatırım", "en": "Partnership & Investment" },
+    "lead": {
+      "tr": "Yatırım, tedarik, proje geliştirme ve uluslararası iş birliği fırsatları için doğru muhatap tek bir çatı: OMAR GROUP.",
+      "en": "For investment, supply, project development and international partnership opportunities — one address: OMAR GROUP."
+    },
+    "body": [
+      {
+        "tr": "Grup yapımız; ortak yatırım, sözleşmeli üretim, distribütörlük, ihracat ve proje bazlı iş birliği modellerine açıktır. Talebiniz, ilgili iştirak ve grup merkezi tarafından birlikte değerlendirilir; size tek bir noktadan dönüş yapılır.",
+        "en": "Our group structure is open to joint investment, contract manufacturing, distribution, export and project-based collaboration models. Your enquiry is evaluated jointly by the relevant subsidiary and the group centre, and you receive a single point of response."
+      }
+    ],
+    "models": [
+      { "title": { "tr": "Ortak Yatırım", "en": "Joint Investment" }, "text": { "tr": "Yeni tesis, kapasite artışı ve ortak girişim modelleri.", "en": "New facilities, capacity expansion and joint venture models." } },
+      { "title": { "tr": "Sözleşmeli Üretim", "en": "Contract Manufacturing" }, "text": { "tr": "Mobilya ve kimya alanlarında fason ve özel etiket üretim.", "en": "Contract and private-label production in furniture and chemicals." } },
+      { "title": { "tr": "Distribütörlük ve İhracat", "en": "Distribution & Export" }, "text": { "tr": "Ürünlerimizin uluslararası pazarlarda temsili ve satışı.", "en": "Representation and sale of our products in international markets." } },
+      { "title": { "tr": "Proje İş Birliği", "en": "Project Collaboration" }, "text": { "tr": "Tasarım, üretim ve uygulama gerektiren anahtar teslim projeler.", "en": "Turnkey projects requiring design, production and implementation." } }
+    ],
+    "formTitle": { "tr": "İş Birliği Teklifi", "en": "Partnership Proposal" }
+  },
+  "contact": {
+    "kicker": { "tr": "Bize Ulaşın", "en": "Get in Touch" },
+    "title": { "tr": "İletişim", "en": "Contact" },
+    "lead": {
+      "tr": "Sorularınız, teklifleriniz ve iş birliği talepleriniz için bize yazın.",
+      "en": "Write to us with your questions, proposals and partnership enquiries."
+    },
+    "formTitle": { "tr": "Mesaj Gönderin", "en": "Send a Message" }
+  }
+}

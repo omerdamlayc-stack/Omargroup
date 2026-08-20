@@ -1,0 +1,169 @@
+{
+  "nav": {
+    "corporate": { "tr": "Kurumsal", "en": "Corporate" },
+    "companies": { "tr": "Grup Şirketleri", "en": "Group Companies" },
+    "sectors": { "tr": "Faaliyet Alanları", "en": "Business Areas" },
+    "projects": { "tr": "Projeler", "en": "Projects" },
+    "sustainability": { "tr": "Sürdürülebilirlik", "en": "Sustainability" },
+    "news": { "tr": "Haberler", "en": "News" },
+    "contact": { "tr": "İletişim", "en": "Contact" },
+    "about": { "tr": "Hakkımızda", "en": "About Us" },
+    "history": { "tr": "Tarihçe", "en": "History" },
+    "governance": { "tr": "Yönetim Yaklaşımı", "en": "Governance" },
+    "vmv": { "tr": "Vizyon, Misyon ve Değerler", "en": "Vision, Mission & Values" },
+    "careers": { "tr": "Kariyer", "en": "Careers" },
+    "suppliers": { "tr": "Tedarikçi Başvurusu", "en": "Supplier Application" },
+    "partnership": { "tr": "İş Birliği ve Yatırım", "en": "Partnership & Investment" },
+    "menu": { "tr": "Menü", "en": "Menu" },
+    "closeMenu": { "tr": "Menüyü kapat", "en": "Close menu" },
+    "openMenu": { "tr": "Menüyü aç", "en": "Open menu" },
+    "home": { "tr": "Ana Sayfa", "en": "Home" },
+    "skipToContent": { "tr": "İçeriğe geç", "en": "Skip to content" },
+    "langSwitch": { "tr": "Switch to English", "en": "Türkçe'ye geç" }
+  },
+  "actions": {
+    "discoverGroup": { "tr": "Grubu Keşfedin", "en": "Discover the Group" },
+    "exploreCompanies": { "tr": "Şirketlerimizi İnceleyin", "en": "Explore Our Companies" },
+    "exploreCompany": { "tr": "Şirketi İncele", "en": "Explore the Company" },
+    "visitWebsite": { "tr": "Web Sitesine Git", "en": "Visit Website" },
+    "allCompanies": { "tr": "Tüm Grup Şirketleri", "en": "All Group Companies" },
+    "allProjects": { "tr": "Tüm Projeler", "en": "All Projects" },
+    "allNews": { "tr": "Tüm Haberler", "en": "All News" },
+    "readMore": { "tr": "Devamını Oku", "en": "Read More" },
+    "contactUs": { "tr": "İletişime Geçin", "en": "Contact Us" },
+    "proposal": { "tr": "İş Birliği Teklifi", "en": "Partnership Proposal" },
+    "send": { "tr": "Gönder", "en": "Send" },
+    "backToTop": { "tr": "Başa dön", "en": "Back to top" },
+    "scrollDown": { "tr": "Keşfetmek için kaydırın", "en": "Scroll to explore" },
+    "viewDetails": { "tr": "Detayları Gör", "en": "View Details" },
+    "back": { "tr": "Geri", "en": "Back" }
+  },
+  "sections": {
+    "groupIntroKicker": { "tr": "OMAR GROUP'a Bakış", "en": "OMAR GROUP at a Glance" },
+    "groupIntro": {
+      "tr": "OMAR GROUP; farklı sektörlerde faaliyet gösteren uzman şirketleri, ortak değerler ve uzun vadeli bir büyüme vizyonu altında bir araya getirir. Üretim gücümüzü, uluslararası deneyimimizi ve girişimci yaklaşımımızı sürdürülebilir değer üretmek için kullanıyoruz.",
+      "en": "OMAR GROUP brings together specialist companies operating in different sectors under shared values and a long-term vision for growth. We use our manufacturing strength, international experience and entrepreneurial approach to create sustainable value."
+    },
+    "synergyKicker": { "tr": "Grup Sinerjisi", "en": "Group Synergy" },
+    "synergyTitle": { "tr": "Bağımsız Uzmanlıklar, Tek Ekosistem", "en": "Independent Expertise, One Ecosystem" },
+    "synergyText": {
+      "tr": "Bir projenin tasarımından üretimine, elektrik altyapısından ürün tedariğine, markalaşmasından uluslararası pazarlara taşınmasına kadar farklı uzmanlıkları tek çatı altında buluşturuyoruz.",
+      "en": "From the design of a project to its production, from electrical infrastructure to product sourcing, from branding to international markets — we unite different areas of expertise under one roof."
+    },
+    "synergyHint": { "tr": "Şirketleri keşfetmek için düğümlere dokunun", "en": "Tap the nodes to explore the companies" },
+    "valueChain": {
+      "design": { "tr": "Tasarım", "en": "Design" },
+      "production": { "tr": "Üretim", "en": "Production" },
+      "infrastructure": { "tr": "Altyapı", "en": "Infrastructure" },
+      "branding": { "tr": "Markalaşma", "en": "Branding" },
+      "trade": { "tr": "Küresel Ticaret", "en": "Global Trade" }
+    },
+    "ctaTitle": { "tr": "Birlikte Daha Büyük Değerler Üretelim.", "en": "Let's Create Greater Value Together." },
+    "ctaText": {
+      "tr": "Yatırım, tedarik, proje geliştirme ve uluslararası iş birliği fırsatları için OMAR GROUP ile iletişime geçin.",
+      "en": "Get in touch with OMAR GROUP for investment, supply, project development and international partnership opportunities."
+    },
+    "relatedCompanies": { "tr": "İlgili Grup Şirketleri", "en": "Related Group Companies" },
+    "dataPending": { "tr": "Veri bekleniyor", "en": "Data pending" },
+    "contentPending": { "tr": "İçerik hazırlanıyor", "en": "Content in preparation" },
+    "draftNotice": {
+      "tr": "Bu sayfadaki içerik taslak niteliğindedir; doğrulama tamamlandığında güncellenecektir.",
+      "en": "The content on this page is a draft and will be updated once verification is complete."
+    },
+    "offices": { "tr": "Ofislerimiz", "en": "Our Offices" },
+    "addressPending": { "tr": "Adres ve iletişim bilgileri eklenecektir.", "en": "Address and contact details to be added." },
+    "capabilities": { "tr": "Uzmanlık Alanları", "en": "Areas of Expertise" },
+    "aboutCompany": { "tr": "Marka Hakkında", "en": "About the Brand" },
+    "qualityApproach": { "tr": "Kalite Yaklaşımı", "en": "Quality Approach" },
+    "qualityText": {
+      "tr": "Grup genelinde kalite; malzeme seçiminden son kontrole kadar süreç odaklı yönetilir. Şirkete özel sertifika ve belgeler doğrulandıkça bu alanda yayınlanacaktır.",
+      "en": "Across the group, quality is managed as a process — from material selection to final inspection. Company-specific certificates will be published here as they are verified."
+    },
+    "markets": { "tr": "Hizmet Verilen Pazarlar", "en": "Markets Served" },
+    "marketsPending": { "tr": "Pazar bilgileri doğrulama sürecindedir.", "en": "Market information is being verified." },
+    "gallery": { "tr": "Galeri", "en": "Gallery" },
+    "galleryPending": { "tr": "Görsel arşivi hazırlanıyor.", "en": "The visual archive is being prepared." },
+    "certificates": { "tr": "Sertifikalar", "en": "Certificates" },
+    "certificatesPending": { "tr": "Belgelendirme bilgileri doğrulandıkça yayınlanacaktır.", "en": "Certification details will be published as they are verified." },
+    "companyContact": { "tr": "Şirket İletişim", "en": "Company Contact" },
+    "filterAll": { "tr": "Tümü", "en": "All" },
+    "filterSector": { "tr": "Sektör", "en": "Sector" },
+    "filterCompany": { "tr": "Grup Şirketi", "en": "Group Company" },
+    "filterCountry": { "tr": "Ülke", "en": "Country" },
+    "noResults": { "tr": "Bu filtrelerle eşleşen kayıt bulunamadı.", "en": "No records match these filters." },
+    "indicatorsKicker": { "tr": "Kurumsal Göstergeler", "en": "Corporate Indicators" }
+  },
+  "footer": {
+    "blurb": {
+      "tr": "OMAR GROUP; üretim, tasarım, enerji, kimya, ticaret ve iletişim alanlarında faaliyet gösteren şirketleri tek bir kurumsal vizyon altında birleştiren çok sektörlü bir şirketler grubudur.",
+      "en": "OMAR GROUP is a multi-sector group of companies uniting businesses in manufacturing, design, energy, chemicals, trade and communications under a single corporate vision."
+    },
+    "companiesTitle": { "tr": "Grup Şirketleri", "en": "Group Companies" },
+    "quickLinks": { "tr": "Hızlı Bağlantılar", "en": "Quick Links" },
+    "officesTitle": { "tr": "Ofisler", "en": "Offices" },
+    "legalTitle": { "tr": "Yasal", "en": "Legal" },
+    "rights": { "tr": "Tüm hakları saklıdır.", "en": "All rights reserved." },
+    "kvkk": { "tr": "KVKK", "en": "PDPL (KVKK)" },
+    "privacy": { "tr": "Gizlilik Politikası", "en": "Privacy Policy" },
+    "cookies": { "tr": "Çerez Politikası", "en": "Cookie Policy" },
+    "disclosure": { "tr": "Aydınlatma Metni", "en": "Privacy Notice" },
+    "socialPending": { "tr": "Sosyal medya hesaplarımız yakında.", "en": "Our social channels are coming soon." }
+  },
+  "forms": {
+    "name": { "tr": "Ad Soyad", "en": "Full Name" },
+    "email": { "tr": "E-posta", "en": "Email" },
+    "phone": { "tr": "Telefon (isteğe bağlı)", "en": "Phone (optional)" },
+    "company": { "tr": "Firma / Kurum", "en": "Company / Organisation" },
+    "subject": { "tr": "Konu", "en": "Subject" },
+    "message": { "tr": "Mesajınız", "en": "Your Message" },
+    "topic": { "tr": "Başvuru Konusu", "en": "Topic" },
+    "topicInvestment": { "tr": "Yatırım ve Ortaklık", "en": "Investment & Partnership" },
+    "topicSupply": { "tr": "Tedarik ve Satın Alma", "en": "Supply & Procurement" },
+    "topicProject": { "tr": "Proje Geliştirme", "en": "Project Development" },
+    "topicExport": { "tr": "İhracat / Distribütörlük", "en": "Export / Distribution" },
+    "topicGeneral": { "tr": "Genel", "en": "General" },
+    "position": { "tr": "İlgilendiğiniz Alan", "en": "Area of Interest" },
+    "cv": { "tr": "Özgeçmiş bağlantısı (LinkedIn, portfolyo vb.)", "en": "CV link (LinkedIn, portfolio, etc.)" },
+    "supplyCategory": { "tr": "Tedarik Kategorisi", "en": "Supply Category" },
+    "consent": {
+      "tr": "Kişisel verilerimin, Aydınlatma Metni kapsamında başvurumun değerlendirilmesi amacıyla işlenmesine onay veriyorum.",
+      "en": "I consent to the processing of my personal data for the evaluation of my application, as described in the Privacy Notice."
+    },
+    "required": { "tr": "Bu alan zorunludur.", "en": "This field is required." },
+    "invalidEmail": { "tr": "Geçerli bir e-posta adresi girin.", "en": "Enter a valid email address." },
+    "sending": { "tr": "Gönderiliyor…", "en": "Sending…" },
+    "success": { "tr": "Mesajınız alındı. En kısa sürede dönüş yapacağız.", "en": "Your message has been received. We will get back to you shortly." },
+    "error": { "tr": "Gönderim sırasında bir sorun oluştu. Lütfen daha sonra tekrar deneyin.", "en": "Something went wrong while sending. Please try again later." },
+    "notConfigured": {
+      "tr": "Form gönderimi yakında etkinleştirilecektir. Bu sırada başvurunuzu iletişim sayfasındaki kanallar üzerinden iletebilirsiniz.",
+      "en": "Form submission will be enabled shortly. In the meantime, please use the channels on the contact page."
+    },
+    "spamNote": { "tr": "Bu form spam koruması ile korunmaktadır.", "en": "This form is protected against spam." }
+  },
+  "cookies": {
+    "title": { "tr": "Çerez Tercihleri", "en": "Cookie Preferences" },
+    "text": {
+      "tr": "Sitemizde, deneyiminizi iyileştirmek için çerezler kullanıyoruz. Zorunlu çerezler sitenin çalışması için gereklidir; analitik çerezler yalnızca onayınızla etkinleşir.",
+      "en": "We use cookies to improve your experience. Essential cookies are required for the site to function; analytics cookies are only activated with your consent."
+    },
+    "acceptAll": { "tr": "Tümünü Kabul Et", "en": "Accept All" },
+    "rejectAll": { "tr": "Yalnızca Zorunlu", "en": "Essential Only" },
+    "customize": { "tr": "Tercihleri Yönet", "en": "Manage Preferences" },
+    "save": { "tr": "Tercihleri Kaydet", "en": "Save Preferences" },
+    "essential": { "tr": "Zorunlu Çerezler", "en": "Essential Cookies" },
+    "essentialText": { "tr": "Sitenin temel işlevleri için gereklidir; devre dışı bırakılamaz.", "en": "Required for the site's core functions; cannot be disabled." },
+    "analytics": { "tr": "Analitik Çerezler", "en": "Analytics Cookies" },
+    "analyticsText": { "tr": "Site kullanımını anonim olarak ölçmemize yardımcı olur.", "en": "Help us measure site usage anonymously." },
+    "marketing": { "tr": "Pazarlama Çerezleri", "en": "Marketing Cookies" },
+    "marketingText": { "tr": "İçerik ve kampanyaların ilgi alanlarınıza göre sunulmasını sağlar.", "en": "Enable content and campaigns tailored to your interests." },
+    "settingsLink": { "tr": "Çerez Tercihleri", "en": "Cookie Preferences" }
+  },
+  "meta": {
+    "titleSuffix": { "tr": "OMAR GROUP", "en": "OMAR GROUP" },
+    "notFoundTitle": { "tr": "Sayfa Bulunamadı", "en": "Page Not Found" },
+    "notFoundText": {
+      "tr": "Aradığınız sayfa taşınmış veya kaldırılmış olabilir.",
+      "en": "The page you are looking for may have been moved or removed."
+    }
+  }
+}

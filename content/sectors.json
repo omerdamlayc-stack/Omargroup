@@ -1,0 +1,86 @@
+{
+  "heading": { "tr": "Faaliyet Alanlarımız", "en": "Our Business Areas" },
+  "intro": {
+    "tr": "Üretimden ticarete, tasarımdan enerjiye — birbirini tamamlayan sektörlerde derinleşen bir uzmanlık.",
+    "en": "From manufacturing to trade, from design to energy — expertise that deepens across complementary sectors."
+  },
+  "items": [
+    {
+      "id": "furniture-manufacturing",
+      "order": 1,
+      "icon": "wood",
+      "title": { "tr": "Mobilya ve Üretim", "en": "Furniture & Manufacturing" },
+      "text": {
+        "tr": "Modern üretim hatları ve malzeme uzmanlığıyla seri üretimden özel tasarıma uzanan mobilya ve üretim çözümleri.",
+        "en": "Furniture and manufacturing solutions spanning serial production to bespoke design, powered by modern production lines and material expertise."
+      },
+      "companies": ["omar-ahsap"]
+    },
+    {
+      "id": "architecture-interiors",
+      "order": 2,
+      "icon": "architecture",
+      "title": { "tr": "Mimari ve İç Mekân", "en": "Architecture & Interiors" },
+      "text": {
+        "tr": "Konseptten anahtar teslime; mekânın işlevini, estetiğini ve değerini birlikte kurgulayan tasarım ve uygulama.",
+        "en": "From concept to turnkey delivery — design and implementation that shape the function, aesthetics and value of space."
+      },
+      "companies": ["omart-design"]
+    },
+    {
+      "id": "electrical-energy",
+      "order": 3,
+      "icon": "energy",
+      "title": { "tr": "Elektrik ve Enerji", "en": "Electrical & Energy" },
+      "text": {
+        "tr": "Güvenli ve sürdürülebilir elektrik altyapısı; taahhütten otomasyona uzanan mühendislik çözümleri.",
+        "en": "Safe and sustainable electrical infrastructure; engineering solutions from contracting to automation."
+      },
+      "companies": ["omar-elektrik"]
+    },
+    {
+      "id": "chemicals",
+      "order": 4,
+      "icon": "chem",
+      "title": { "tr": "Kimya ve Ev Kimyasalları", "en": "Chemicals & Home Care" },
+      "text": {
+        "tr": "Ev bakımından endüstriyel formülasyonlara; bilim ve üretim disipliniyle geliştirilen kimyasal çözümler.",
+        "en": "From home care to industrial formulations — chemical solutions developed with science and manufacturing discipline."
+      },
+      "companies": ["odak-global", "art-kimya"]
+    },
+    {
+      "id": "international-trade",
+      "order": 5,
+      "icon": "trade",
+      "title": { "tr": "Uluslararası Ticaret", "en": "International Trade" },
+      "text": {
+        "tr": "Yerel üretimi küresel pazarlarla buluşturan ihracat, tedarik ve pazar geliştirme ağı.",
+        "en": "An export, sourcing and market development network connecting local production with global markets."
+      },
+      "companies": ["omar-tradeco"]
+    },
+    {
+      "id": "media-brand",
+      "order": 6,
+      "icon": "creative",
+      "title": { "tr": "Medya, Reklam ve Marka Yönetimi", "en": "Media, Advertising & Brand Management" },
+      "text": {
+        "tr": "Strateji ve yaratıcılığı buluşturan; markaları görünür ve değerli kılan bütüncül iletişim yönetimi.",
+        "en": "Holistic communication management that unites strategy and creativity, making brands visible and valuable."
+      },
+      "companies": ["omar-ajans"]
+    },
+    {
+      "id": "investment-development",
+      "order": 7,
+      "icon": "investment",
+      "title": { "tr": "Yatırım ve Proje Geliştirme", "en": "Investment & Project Development" },
+      "text": {
+        "tr": "Sektörler arası sinerjiyi yeni yatırımlara ve uzun vadeli projelere dönüştüren grup seviyesinde geliştirme yaklaşımı.",
+        "en": "A group-level development approach that turns cross-sector synergy into new investments and long-term projects."
+      },
+      "companies": ["omar-tradeco", "omart-design"]
+    }
+  ]
+}

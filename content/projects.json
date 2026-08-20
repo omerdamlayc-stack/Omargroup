@@ -1,0 +1,35 @@
+{
+  "heading": { "tr": "Seçkin Projeler", "en": "Selected Projects" },
+  "intro": {
+    "tr": "Grup şirketlerimizin tamamladığı projeler tek bir portföy altında derlenmektedir.",
+    "en": "Projects completed by our group companies are being compiled into a single portfolio."
+  },
+  "empty": {
+    "tr": "Proje portföyümüz şu anda derleniyor. Tamamlanan projelerimiz; sektör, ülke ve grup şirketi filtreleriyle bu sayfada yayınlanacaktır.",
+    "en": "Our project portfolio is currently being compiled. Completed projects will be published here with sector, country and group company filters."
+  },
+  "_usage": "Yeni proje: items dizisine kayıt ekleyin ve draft:false yapın. slug her iki dil için URL oluşturur. company alanı companies.json'daki id ile eşleşmelidir. sector alanı sectors.json'daki id ile eşleşmelidir. images: assets/img/projects/ altına koyacağınız dosya adları.",
+  "items": [
+    {
+      "id": "ornek-proje",
+      "draft": true,
+      "slug": { "tr": "ornek-proje", "en": "sample-project" },
+      "title": { "tr": "Örnek Proje Şablonu", "en": "Sample Project Template" },
+      "location": { "tr": "Şehir, Ülke", "en": "City, Country" },
+      "country": "TR",
+      "year": "",
+      "company": "omar-ahsap",
+      "sector": "furniture-manufacturing",
+      "summary": {
+        "tr": "Tek cümlelik proje özeti. Bu kayıt bir şablondur; draft:false yapıldığında yayınlanır.",
+        "en": "One-sentence project summary. This entry is a template; it is published once draft is set to false."
+      },
+      "body": {
+        "tr": "Projenin kapsamı, süreci ve sonuçları hakkında ayrıntılı açıklama paragrafları.",
+        "en": "Detailed paragraphs on the project's scope, process and outcomes."
+      },
+      "images": [],
+      "scope": []
+    }
+  ]
+}
