@@ -9,6 +9,10 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var lang = doc.body.getAttribute('data-lang') || 'tr';
 
+  /* ---------- Açılış perdesi temizliği ---------- */
+  var veil = doc.querySelector('[data-intro]');
+  if (veil) setTimeout(function () { veil.remove(); }, reduceMotion ? 0 : 2400);
+
   /* ---------- Üst menü: kaydırma durumu ---------- */
   var header = doc.querySelector('[data-header]');
   var lastY = 0;

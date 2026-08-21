@@ -21,13 +21,28 @@ function svgWrap(uid, inner, opts = {}) {
   const vb = opts.viewBox || '0 0 800 800';
   const cls = opts.class ? ` class="${opts.class}"` : '';
   const pres = opts.preserve || 'xMidYMid slice';
-  return `<svg${cls} viewBox="${vb}" preserveAspectRatio="${pres}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" role="presentation">${inner}</svg>`;
+  let scene = '', vig = '';
+  if (opts.scene) {
+    // Sinematik sahne: derin zemin + vurgu rengi ışıması + sıcak altın parıltı + vinyet.
+    const c = opts.scene;
+    scene = `<defs>
+<linearGradient id="${uid}-sky" x1="0" y1="0" x2="0.25" y2="1"><stop offset="0%" stop-color="#1A2130"/><stop offset="48%" stop-color="#111620"/><stop offset="100%" stop-color="#0A0D12"/></linearGradient>
+<radialGradient id="${uid}-gl1" cx="0.7" cy="0.26" r="0.75"><stop offset="0%" stop-color="${c}" stop-opacity="0.4"/><stop offset="46%" stop-color="${c}" stop-opacity="0.1"/><stop offset="100%" stop-color="${c}" stop-opacity="0"/></radialGradient>
+<radialGradient id="${uid}-gl2" cx="0.12" cy="0.9" r="0.7"><stop offset="0%" stop-color="${GOLD}" stop-opacity="0.16"/><stop offset="100%" stop-color="${GOLD}" stop-opacity="0"/></radialGradient>
+<radialGradient id="${uid}-vig" cx="0.5" cy="0.44" r="0.78"><stop offset="0%" stop-color="#05070A" stop-opacity="0"/><stop offset="72%" stop-color="#05070A" stop-opacity="0.1"/><stop offset="100%" stop-color="#05070A" stop-opacity="0.62"/></radialGradient>
+</defs>
+<rect width="800" height="800" fill="url(#${uid}-sky)"/>
+<rect width="800" height="800" fill="url(#${uid}-gl1)"/>
+<rect width="800" height="800" fill="url(#${uid}-gl2)"/>`;
+    vig = `<rect width="800" height="800" fill="url(#${uid}-vig)"/>`;
+  }
+  return `<svg${cls} viewBox="${vb}" preserveAspectRatio="${pres}" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" role="presentation">${scene}${inner}${vig}</svg>`;
 }
 
 /* ---------------- Sektör sanatları ---------------- */
 
 // Ahşap: akan damar/halka çizgileri + budak
-function artWood(uid, c) {
+function artWood(uid, c, opts) {
   const r = rng(11);
   let paths = '';
   const knotX = 560, knotY = 300;
@@ -48,11 +63,11 @@ function artWood(uid, c) {
   for (let k = 0; k < 4; k++) {
     paths += `<ellipse cx="${knotX}" cy="${knotY}" rx="${14 + k * 13}" ry="${9 + k * 9}" stroke="${c}" opacity="${f2(0.45 - k * 0.09)}" stroke-width="1.2"/>`;
   }
-  return svgWrap(uid, paths);
+  return svgWrap(uid, paths, opts);
 }
 
 // Ev kimyası: saflık — yükselen damla/baloncuklar + yumuşak dalga
-function artHomechem(uid, c) {
+function artHomechem(uid, c, opts) {
   const r = rng(23);
   let out = `<defs><radialGradient id="${uid}-g"><stop offset="0%" stop-color="${c}" stop-opacity="0.35"/><stop offset="100%" stop-color="${c}" stop-opacity="0"/></radialGradient></defs>`;
   out += `<circle cx="560" cy="250" r="220" fill="url(#${uid}-g)"/>`;
@@ -66,11 +81,11 @@ function artHomechem(uid, c) {
     for (let x = 0; x <= 820; x += 100) d += ` Q ${x + 50} ${560 + w * 60 + (w % 2 ? -26 : 26)}, ${x + 100} ${560 + w * 60}`;
     out += `<path d="${d}" stroke="${c}" stroke-width="1.2" opacity="${f2(0.32 - w * 0.09)}"/>`;
   }
-  return svgWrap(uid, out);
+  return svgWrap(uid, out, opts);
 }
 
 // Enerji: akım sinüsleri + parlak düğümler
-function artEnergy(uid, c) {
+function artEnergy(uid, c, opts) {
   const r = rng(37);
   let out = `<defs><linearGradient id="${uid}-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${c}" stop-opacity="0"/><stop offset="50%" stop-color="${c}" stop-opacity="0.4"/><stop offset="100%" stop-color="${c}" stop-opacity="0"/></linearGradient></defs>`;
   out += `<rect x="588" y="0" width="2" height="800" fill="url(#${uid}-b)"/>`;
@@ -87,11 +102,11 @@ function artEnergy(uid, c) {
     const x = 70 + r() * 660, y = 90 + r() * 620;
     out += `<circle cx="${f2(x)}" cy="${f2(y)}" r="2.4" fill="${c}" opacity="0.85"/><circle cx="${f2(x)}" cy="${f2(y)}" r="9" stroke="${c}" stroke-width="1" opacity="0.3"/>`;
   }
-  return svgWrap(uid, out);
+  return svgWrap(uid, out, opts);
 }
 
 // Yaratıcı iletişim: diyafram yaprakları + ışınlar
-function artCreative(uid, c) {
+function artCreative(uid, c, opts) {
   let out = '';
   const cx = 400, cy = 380;
   for (let ring = 0; ring < 4; ring++) {
@@ -108,11 +123,11 @@ function artCreative(uid, c) {
     out += `<line x1="${f2(cx + r1 * Math.cos(a))}" y1="${f2(cy + r1 * Math.sin(a))}" x2="${f2(cx + r2 * Math.cos(a))}" y2="${f2(cy + r2 * Math.sin(a))}" stroke="${c}" stroke-width="1" opacity="${f2(0.14 + (i % 3) * 0.1)}"/>`;
   }
   out += `<circle cx="${cx}" cy="${cy}" r="7" fill="${c}" opacity="0.9"/><circle cx="${cx}" cy="${cy}" r="46" stroke="${c}" stroke-width="1.4" opacity="0.6"/>`;
-  return svgWrap(uid, out);
+  return svgWrap(uid, out, opts);
 }
 
 // Endüstriyel kimya: altıgen kafes + vurgulu bağlar
-function artChem(uid, c) {
+function artChem(uid, c, opts) {
   const r = rng(53);
   let out = '';
   const R = 52, dx = R * 1.732, dy = R * 1.5;
@@ -134,11 +149,11 @@ function artChem(uid, c) {
   for (const [x, y] of nodes.slice(0, 12)) {
     out += `<circle cx="${f2(x)}" cy="${f2(y)}" r="4" fill="${c}" opacity="0.75"/><circle cx="${f2(x)}" cy="${f2(y)}" r="11" stroke="${c}" stroke-width="1" opacity="0.25"/>`;
   }
-  return svgWrap(uid, out);
+  return svgWrap(uid, out, opts);
 }
 
 // Uluslararası ticaret: küre kafesi + rota yayları
-function artTrade(uid, c) {
+function artTrade(uid, c, opts) {
   const r = rng(71);
   let out = '';
   const cx = 400, cy = 420, R = 300;
@@ -160,11 +175,11 @@ function artTrade(uid, c) {
     out += `<path d="M ${f2(x1)} ${f2(y1)} Q ${f2(mx)} ${f2(my)}, ${f2(x2)} ${f2(y2)}" stroke="${c}" stroke-width="1.1" opacity="${f2(0.3 + (i % 3) * 0.12)}"/>`;
   }
   for (const [x, y] of pts) out += `<circle cx="${f2(x)}" cy="${f2(y)}" r="3" fill="${c}" opacity="0.85"/>`;
-  return svgWrap(uid, out);
+  return svgWrap(uid, out, opts);
 }
 
 // Mimari: perspektif çizgileri + altın oran
-function artArchitecture(uid, c) {
+function artArchitecture(uid, c, opts) {
   let out = '';
   const vx = 640, vy = 300;
   for (let i = 0; i < 15; i++) {
@@ -181,11 +196,11 @@ function artArchitecture(uid, c) {
   out += `<rect x="120" y="430" width="181" height="181" stroke="${c}" stroke-width="1" opacity="0.3"/>`;
   out += `<path d="M 120 430 A 181 181 0 0 1 301 611" stroke="${c}" stroke-width="1.4" opacity="0.65"/>`;
   out += `<circle cx="301" cy="430" r="3.4" fill="${c}" opacity="0.9"/>`;
-  return svgWrap(uid, out);
+  return svgWrap(uid, out, opts);
 }
 
 // Grup / genel: merkez halkalar + yedi ışın (yedi iştirak)
-function artGroup(uid, c = GOLD) {
+function artGroup(uid, c = GOLD, opts) {
   let out = '';
   const cx = 400, cy = 400;
   for (let i = 0; i < 5; i++) {
@@ -199,7 +214,7 @@ function artGroup(uid, c = GOLD) {
     out += `<circle cx="${f2(x2)}" cy="${f2(y2)}" r="3.2" fill="${c}" opacity="0.8"/>`;
   }
   out += `<circle cx="${cx}" cy="${cy}" r="5" fill="${c}" opacity="0.95"/>`;
-  return svgWrap(uid, out);
+  return svgWrap(uid, out, opts);
 }
 
 const ART = {
@@ -210,12 +225,13 @@ const ART = {
   chem: artChem,
   trade: artTrade,
   architecture: artArchitecture,
-  group: (uid, c) => artGroup(uid, c),
+  group: (uid, c, opts) => artGroup(uid, c, opts),
 };
 
-export function sectorArt(style, accent, uid) {
+// opts.scene: true → çizgi sanatının altına sinematik sahne (zemin + ışıma + vinyet) serilir.
+export function sectorArt(style, accent, uid, opts = {}) {
   const fn = ART[style] || artGroup;
-  return fn(uid, accent || GOLD);
+  return fn(uid, accent || GOLD, opts.scene ? { scene: accent || GOLD } : {});
 }
 
 /* ---------------- Logo ve monogram ---------------- */

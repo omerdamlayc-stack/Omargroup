@@ -3,14 +3,16 @@ import { esc, t, published } from '../lib/util.mjs';
 import { r, companyPath } from '../lib/routes.mjs';
 import { pageHero, ctaBand, sectionHead, emptyState, icon, pendingChip } from '../lib/html.mjs';
 import { sectorArt, monogram } from '../lib/art.mjs';
+import { photoPicture } from '../lib/photos.mjs';
 import { breadcrumbSchema } from '../lib/schema.mjs';
 
 export function companiesIndex(ctx, lang) {
   const M = ctx.companiesMeta, A = ctx.i18n.actions;
   const panels = ctx.companies.map((co, i) => {
     const idx = String(i + 1).padStart(2, '0');
+    const photo = photoPicture(ctx.photos, co.id);
     return `<a class="co-panel co-panel--index" href="${companyPath(co, lang)}" style="--accent:${co.accent}" data-reveal>
-      <div class="co-panel__art" aria-hidden="true">${sectorArt(co.artStyle, co.accent, `ci${i}`)}</div>
+      <div class="co-panel__art${photo ? ' co-panel__art--photo' : ''}" aria-hidden="true">${photo || sectorArt(co.artStyle, co.accent, `ci${i}`, { scene: true })}</div>
       <div class="co-panel__body">
         <span class="co-panel__index">${idx}</span>
         <div class="co-panel__main">
@@ -65,9 +67,10 @@ export function companyDetail(ctx, lang, co) {
         <div class="project-card__body"><span class="project-card__meta">${esc(t(p.location, lang))}${p.year ? ` · ${esc(p.year)}` : ''}</span><h3 class="project-card__title">${esc(t(p.title, lang))}</h3></div></a>`).join('')}</div>`
     : emptyState(ctx, lang, t(ctx.projects.empty, lang), 'architecture');
 
+  const heroPhoto = photoPicture(ctx.photos, co.id, { eager: true });
   const body = `
 <section class="co-hero" style="--accent:${co.accent}">
-  <div class="co-hero__art" aria-hidden="true">${sectorArt(co.artStyle, co.accent, 'cohero')}</div>
+  <div class="co-hero__art${heroPhoto ? ' co-hero__art--photo' : ''}" aria-hidden="true">${heroPhoto || sectorArt(co.artStyle, co.accent, 'cohero', { scene: true })}</div>
   <div class="co-hero__shade" aria-hidden="true"></div>
   <div class="container co-hero__content">
     ${ctx.breadcrumbsHtml(ctx, lang, crumbs)}

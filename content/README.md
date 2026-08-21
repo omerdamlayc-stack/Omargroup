@@ -52,6 +52,25 @@ Yıl ve olay doğrulandıkça kayıt ekleyin, `draft: false` yapın; zaman çize
 
 Metinler **taslaktır** ve sayfalarda taslak uyarısıyla yayınlanır. Hukuk onayından sonra `[ŞİRKET UNVANI]`, `[ADRES]` alanlarını doldurup ilgili dokümanın `draft` değerini `false` yapın (uyarı kalkar).
 
+## Fotoğraflar (sinematik görsel katmanı)
+
+Site fotoğrafsız da çalışır: her alan, sektöre özgü sinematik SVG sahnesiyle üretilir.
+Gerçek/sinematik fotoğraflar hazır olduğunda tek yapmanız gereken dosyayı
+`assets/img/photos/` klasörüne doğru adla koymaktır — build otomatik algılar,
+JSON düzenlemek gerekmez:
+
+| Dosya adı                     | Kullanıldığı yer                                   |
+| ----------------------------- | -------------------------------------------------- |
+| `hero-1` … `hero-4`           | Ana sayfa hero rotasyonu (1. kare ilk görünendir)  |
+| `omar-ahsap`, `odak-global`, `omar-elektrik`, `omar-ajans`, `art-kimya`, `omar-tradeco`, `omart-design` | İlgili iştirakin ana sayfa paneli + detay hero'su |
+| `project-<proje-id>`          | Proje kartı + proje detay sayfası medya bandı      |
+| `group`                       | Hakkımızda sayfası medya bandı                     |
+
+- Desteklenen uzantılar: `.avif`, `.webp`, `.jpg`, `.jpeg`, `.png`.
+- Aynı adla birden çok format koyarsanız (`omar-ahsap.avif` + `omar-ahsap.webp` + `omar-ahsap.jpg`) tarayıcıya en verimli olan sunulur (`<picture>`).
+- Önerilen boyut: yatay 16:9, uzun kenar 1920–2400 px, WebP kalite ~80.
+- Fotoğraflar koyu zeminle harmanlanır (üzerine degrade gölge biner); koyu, sinematik, insansız kareler en iyi sonucu verir.
+
 ## Kurallar
 
 - Doğrulanmamış istatistik, sertifika, müşteri veya ülke bilgisi **girmeyin** — sistem eksik alanlar için tasarlanmış "hazırlanıyor" durumlarına sahiptir; boş bırakmak sahte veriden her zaman iyidir.

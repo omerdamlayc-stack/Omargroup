@@ -229,6 +229,7 @@ export function layout(ctx, lang, page) {
   ${schemas}
 </head>
 <body class="${page.bodyClass || ''}" data-lang="${lang}"${site.forms.endpoint ? ` data-form-endpoint="${esc(site.forms.endpoint)}"` : ''}${site.analytics.gtagId ? ` data-gtag="${esc(site.analytics.gtagId)}"` : ''}>
+  ${page.isHome ? `<div class="intro-veil" data-intro aria-hidden="true" hidden><div class="intro-veil__box">${monogram(72)}<span class="intro-veil__word">OMAR GROUP</span></div></div><script>(function(){var v=document.querySelector('[data-intro]');if(!v)return;try{if(sessionStorage.getItem('og-intro')){v.remove();}else{v.hidden=false;sessionStorage.setItem('og-intro','1');}}catch(e){v.hidden=false;}})();</script>` : ''}
   <a class="skip-link" href="#main">${esc(t(i18n.nav.skipToContent, lang))}</a>
   ${header(ctx, lang, page.activeNav, altPath)}
   <main id="main">

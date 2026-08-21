@@ -2,7 +2,7 @@
 
 Çok sektörlü bir şirketler grubu olan **OMAR GROUP** için tasarlanmış, iki dilli (TR/EN), tamamen statik ve bağımlılıksız kurumsal web sitesi.
 
-**Tasarım dili:** koyu antrasit zemin, kırık beyaz editoryal alanlar, ölçülü şampanya altını vurgular; Marcellus (display) + Manrope (metin) tipografisi. Fotoğraf yerine her sektöre özgü, programatik olarak üretilen ince çizgili SVG sanat sistemi kullanılır — gerçek marka fotoğrafçılığı hazır olduğunda içerik sisteminden eklenebilir.
+**Tasarım dili:** koyu antrasit zemin, kırık beyaz editoryal alanlar, ölçülü şampanya altını vurgular; Marcellus (display) + Manrope (metin) tipografisi. Görsel katman iki kademelidir: `assets/img/photos/` klasörüne konvansiyonel adlarla (`hero-1`, `omar-ahsap`, `project-<id>`, `group`…) fotoğraf eklendiğinde build bunları otomatik kullanır; fotoğraf yoksa her sektöre özgü, programatik olarak üretilen sinematik SVG sahneleri devreye girer. Ayrıntı: [`content/README.md`](content/README.md).
 
 ## Hızlı Başlangıç
 

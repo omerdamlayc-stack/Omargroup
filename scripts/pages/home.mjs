@@ -3,6 +3,7 @@ import { esc, t, published } from '../lib/util.mjs';
 import { r, companyPath } from '../lib/routes.mjs';
 import { sectionHead, ctaBand, emptyState, icon } from '../lib/html.mjs';
 import { sectorArt, worldPanel, synergyDiagram } from '../lib/art.mjs';
+import { photoPicture } from '../lib/photos.mjs';
 import { organizationSchema } from '../lib/schema.mjs';
 
 export function homePage(ctx, lang) {
@@ -10,11 +11,14 @@ export function homePage(ctx, lang) {
   const S = i18n.sections, A = i18n.actions;
 
   /* --- Hero --- */
+  // Rotasyon yuvaları: assets/img/photos/hero-1..4 varsa fotoğraf, yoksa sinematik SVG sahnesi
   const heroArts = ['group', 'wood', 'energy', 'trade']
     .map((style, idx) => {
       const co = companies.find((c) => c.artStyle === style);
       const accent = style === 'group' ? undefined : co?.accent;
-      return `<div class="hero__art${idx === 0 ? ' is-active' : ''}" data-hero-art>${sectorArt(style, accent, `h${idx}`)}</div>`;
+      const photo = photoPicture(ctx.photos, `hero-${idx + 1}`, { eager: idx === 0 });
+      const media = photo || sectorArt(style, accent, `h${idx}`, { scene: true });
+      return `<div class="hero__art${idx === 0 ? ' is-active' : ''}${photo ? ' hero__art--photo' : ''}" data-hero-art>${media}</div>`;
     })
     .join('');
 
@@ -73,8 +77,9 @@ export function homePage(ctx, lang) {
   const panels = companies
     .map((co, i) => {
       const idx = String(i + 1).padStart(2, '0');
+      const photo = photoPicture(ctx.photos, co.id);
       return `<a class="co-panel" href="${companyPath(co, lang)}" style="--accent:${co.accent}" data-reveal>
-      <div class="co-panel__art" aria-hidden="true">${sectorArt(co.artStyle, co.accent, `p${i}`)}</div>
+      <div class="co-panel__art${photo ? ' co-panel__art--photo' : ''}" aria-hidden="true">${photo || sectorArt(co.artStyle, co.accent, `p${i}`, { scene: true })}</div>
       <div class="co-panel__body">
         <span class="co-panel__index">${idx}</span>
         <div class="co-panel__main">
@@ -222,8 +227,9 @@ export function projectCard(ctx, lang, p) {
   const { companies } = ctx;
   const co = companies.find((c) => c.id === p.company);
   const { projectPath } = ctxRoutes();
+  const photo = photoPicture(ctx.photos, `project-${p.id}`);
   return `<a class="project-card" href="${projectPath(p, lang)}" data-reveal${co ? ` style="--accent:${co.accent}"` : ''}>
-    <div class="project-card__art">${sectorArt(co?.artStyle || 'group', co?.accent, `pr-${p.id}`)}</div>
+    <div class="project-card__art${photo ? ' project-card__art--photo' : ''}">${photo || sectorArt(co?.artStyle || 'group', co?.accent, `pr-${p.id}`, { scene: true })}</div>
     <div class="project-card__body">
       <span class="project-card__meta">${esc(t(p.location, lang))}${p.year ? ` · ${esc(p.year)}` : ''}</span>
       <h3 class="project-card__title">${esc(t(p.title, lang))}</h3>

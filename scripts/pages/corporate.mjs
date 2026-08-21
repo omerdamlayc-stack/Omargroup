@@ -3,6 +3,7 @@ import { esc, t, published } from '../lib/util.mjs';
 import { r, companyPath } from '../lib/routes.mjs';
 import { pageHero, ctaBand, sectionHead, emptyState, icon } from '../lib/html.mjs';
 import { sectorArt } from '../lib/art.mjs';
+import { photoPicture } from '../lib/photos.mjs';
 import { breadcrumbSchema } from '../lib/schema.mjs';
 
 export function aboutPage(ctx, lang) {
@@ -17,6 +18,7 @@ export function aboutPage(ctx, lang) {
 
   const body = `
 ${pageHero(ctx, lang, { kicker: t(P.kicker, lang), title: esc(t(P.title, lang)), lead: t(P.lead, lang), crumbs: [{ name: t(P.title, lang), path: r('about', lang) }] })}
+${(() => { const ph = photoPicture(ctx.photos, 'group', { eager: true }); return ph ? `<div class="media-band" data-reveal>${ph}</div>` : ''; })()}
 <section class="section">
   <div class="container narrow prose">${paras}</div>
 </section>

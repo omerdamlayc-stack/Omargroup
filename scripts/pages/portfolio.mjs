@@ -3,6 +3,7 @@ import { esc, t, published, formatDate } from '../lib/util.mjs';
 import { r, projectPath, newsPath, companyPath } from '../lib/routes.mjs';
 import { pageHero, ctaBand, emptyState, icon } from '../lib/html.mjs';
 import { sectorArt } from '../lib/art.mjs';
+import { photoPicture } from '../lib/photos.mjs';
 import { breadcrumbSchema, articleSchema } from '../lib/schema.mjs';
 
 /* ---------- Projeler ---------- */
@@ -27,8 +28,9 @@ export function projectsPage(ctx, lang) {
 
     const cards = items.map((p) => {
       const co = ctx.companies.find((c) => c.id === p.company);
+      const photo = photoPicture(ctx.photos, `project-${p.id}`);
       return `<a class="project-card" href="${projectPath(p, lang)}" data-reveal data-sector="${esc(p.sector)}" data-company="${esc(p.company)}" data-country="${esc(p.country)}"${co ? ` style="--accent:${co.accent}"` : ''}>
-        <div class="project-card__art">${sectorArt(co?.artStyle || 'group', co?.accent, `pl-${p.id}`)}</div>
+        <div class="project-card__art${photo ? ' project-card__art--photo' : ''}">${photo || sectorArt(co?.artStyle || 'group', co?.accent, `pl-${p.id}`, { scene: true })}</div>
         <div class="project-card__body">
           <span class="project-card__meta">${esc(t(p.location, lang))}${p.year ? ` · ${esc(p.year)}` : ''}</span>
           <h2 class="project-card__title">${esc(t(p.title, lang))}</h2>
@@ -71,6 +73,7 @@ export function projectDetail(ctx, lang, p) {
   const scope = (p.scope || []).map((s2) => `<li>${esc(t(s2, lang))}</li>`).join('');
   const body = `
 ${pageHero(ctx, lang, { kicker: `${t(p.location, lang)}${p.year ? ` · ${p.year}` : ''}`, title: esc(t(p.title, lang)), lead: t(p.summary, lang), crumbs, accent: co?.accent })}
+${(() => { const ph = photoPicture(ctx.photos, `project-${p.id}`, { eager: true }); return ph ? `<div class="media-band" data-reveal>${ph}</div>` : ''; })()}
 <section class="section">
   <div class="container">
     <div class="co-detail-grid">

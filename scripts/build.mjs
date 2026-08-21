@@ -11,6 +11,7 @@ import { t, published } from './lib/util.mjs';
 import { ROUTES, r, companyPath, projectPath, newsPath } from './lib/routes.mjs';
 import { layout, breadcrumbs } from './lib/html.mjs';
 import { faviconSvg } from './lib/art.mjs';
+import { scanPhotos } from './lib/photos.mjs';
 
 import { homePage } from './pages/home.mjs';
 import { aboutPage, historyPage, governancePage, vmvPage } from './pages/corporate.mjs';
@@ -42,6 +43,8 @@ const milestones = readJson('content/milestones.json');
 const locations = readJson('content/locations.json');
 const legal = readJson('content/legal/legal.json');
 
+const photos = scanPhotos(ROOT);
+
 const companies = companiesRaw.items
   .filter((c) => c.active !== false)
   .sort((a, b) => (a.order || 0) - (b.order || 0));
@@ -58,6 +61,7 @@ const assetVer = crypto.createHash('sha256')
 const ctx = {
   site, i18n, pages, companies, sectors, projects, news, stats, values, milestones, locations, legal,
   companiesMeta: { heading: companiesRaw.heading, intro: companiesRaw.intro },
+  photos,
   sectorsMeta: { heading: sectors.heading, intro: sectors.intro },
   assetVer,
   breadcrumbsHtml: (c, lang, crumbs) => breadcrumbs(c, lang, crumbs),
