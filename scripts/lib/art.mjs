@@ -275,22 +275,31 @@ export function icon(name, size = 24, cls = 'icon') {
 
 /* ---------------- Dünya paneli ---------------- */
 
-// Sade, premium bir "küresel varlık" paneli: graticule + konum işaretleri + bağlantı yayları.
-// Doğruluk iddiası taşıyan bir harita değil; lokasyonların soyut, zarif bir temsili.
+import { WORLD_VIEW, landDotsPath } from './worldland.mjs';
+
+// Sade, premium bir "küresel varlık" haritası: noktalı kıta silüeti (Natural Earth
+// verisinden üretilmiş, bkz. worldland.mjs) + konum işaretleri + bağlantı yayları.
 export function worldPanel(locations, lang, tFn) {
-  const W = 1200, H = 520;
-  let out = '';
-  // Graticule
-  for (let i = 1; i < 12; i++) {
-    out += `<line x1="${(W / 12) * i}" y1="0" x2="${(W / 12) * i}" y2="${H}" stroke="currentColor" stroke-width="0.6" opacity="0.10"/>`;
-  }
-  for (let i = 1; i < 6; i++) {
-    out += `<line x1="0" y1="${(H / 6) * i}" x2="${W}" y2="${(H / 6) * i}" stroke="currentColor" stroke-width="0.6" opacity="0.10"/>`;
-  }
-  // Lon/lat → pano koordinatı (Avrupa/Anadolu odaklı pencere: lon 4..34, lat 50..38)
-  const px = (lon) => ((lon - 4) / 30) * W * 0.72 + W * 0.14;
-  const py = (lat) => ((50 - lat) / 12) * H * 0.56 + H * 0.2;
+  const { LON0, LAT1, S, W, H, STEP } = WORLD_VIEW;
+  const px = (lon) => (lon - LON0) * S;
+  const py = (lat) => (LAT1 - lat) * S;
   const pts = locations.map((l) => ({ ...l, x: px(l.lon), y: py(l.lat) }));
+  let out = '';
+  // Noktalı kara silüeti: kenarlara doğru yumuşakça kaybolur; işaretlerin
+  // çevresinde ikinci bir altın katman derinlik verir.
+  out += `<defs>
+    <path id="world-land" d="${landDotsPath()}"/>
+    <radialGradient id="world-fade" cx="50%" cy="46%" r="72%">
+      <stop offset="0" stop-color="#fff"/><stop offset="0.7" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0.22"/>
+    </radialGradient>
+    <mask id="world-mask"><rect width="${W}" height="${H}" fill="url(#world-fade)"/></mask>
+    <clipPath id="world-near">${pts.map((p) => `<circle cx="${f2(p.x)}" cy="${f2(p.y)}" r="66"/>`).join('')}</clipPath>
+  </defs>`;
+  const dotStyle = `stroke-width="4.4" stroke-linecap="round" stroke-dasharray="0 ${STEP}"`;
+  out += `<g mask="url(#world-mask)">
+    <use href="#world-land" stroke="currentColor" opacity="0.20" ${dotStyle}/>
+    <use href="#world-land" stroke="${GOLD}" opacity="0.5" ${dotStyle} clip-path="url(#world-near)"/>
+  </g>`;
   // Bağlantı yayları
   for (let i = 0; i < pts.length; i++) {
     for (let j = i + 1; j < pts.length; j++) {
