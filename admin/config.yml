@@ -5,7 +5,7 @@
 backend:
   name: github
   repo: omerdamlayc-stack/Omargroup
-  branch: claude/omar-group-corporate-website-qhxbmd
+  branch: claude/omar-group-corporate-website-7we3y5
 
 media_folder: "assets/img/uploads"
 public_folder: "/assets/img/uploads"
