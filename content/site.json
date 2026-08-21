@@ -1,0 +1,67 @@
+{
+  "_readme": "OMAR GROUP site geneli ayarlar. 'status: pending' işaretli alanlar doğrulanmış veri girilene kadar sitede YAYINLANMAZ. Değer girdikten sonra status alanını 'live' yapın ve `npm run build` çalıştırın.",
+
+  "brand": {
+    "name": "OMAR GROUP",
+    "tagline": {
+      "tr": "Farklı Sektörler. Tek Vizyon. Güçlü Gelecek.",
+      "en": "Different Sectors. One Vision. A Strong Future."
+    },
+    "subline": {
+      "tr": "Üretimden teknolojiye, tasarımdan uluslararası ticarete uzanan yapımızla geleceğin değerlerini bugünden inşa ediyoruz.",
+      "en": "From manufacturing to technology, from design to international trade — we build tomorrow's value, today."
+    },
+    "logoNote": "Resmî OMAR GROUP logosu teslim edildiğinde assets/img/ altına eklenip lib/art.mjs içindeki wordmark ile değiştirilmelidir. Mevcut işaret; yedi iştiraki tek çatı altında birleştiren yedi parçalı halka monogramıdır ve dijital kullanım için optimize edilmiştir."
+  },
+
+  "siteUrl": {
+    "value": "",
+    "status": "pending",
+    "note": "Gerçek alan adı (örn. https://www.omargroup.com.tr) girilince canonical, sitemap ve Open Graph mutlak URL'leri otomatik oluşturulur."
+  },
+
+  "seo": {
+    "titleSuffix": {
+      "tr": "OMAR GROUP",
+      "en": "OMAR GROUP"
+    }
+  },
+
+  "showDraftBadges": true,
+  "_showDraftBadges_note": "true iken 'draft: true' işaretli içerikler üzerinde 'TASLAK — yayın öncesi doğrulanacak' rozeti görünür. Yayına çıkmadan önce içerikler doğrulanıp bu alan false yapılmalıdır.",
+
+  "contact": {
+    "email": { "value": "", "status": "pending", "note": "Kurumsal e-posta doğrulanınca girilecek" },
+    "phone": { "value": "", "status": "pending", "note": "Santral / merkez telefon doğrulanınca girilecek" }
+  },
+
+  "social": [
+    { "platform": "linkedin", "label": "LinkedIn", "url": "", "status": "pending" },
+    { "platform": "instagram", "label": "Instagram", "url": "", "status": "pending" },
+    { "platform": "youtube", "label": "YouTube", "url": "", "status": "pending" },
+    { "platform": "x", "label": "X", "url": "", "status": "pending" }
+  ],
+
+  "forms": {
+    "endpoint": "",
+    "status": "pending",
+    "note": "Formspree / Basin / kendi API'niz gibi bir POST endpoint'i girin (örn. https://formspree.io/f/xxxx). Boşken formlar gönderim yerine kullanıcıya 'e-posta ile iletişim' yönlendirmesi gösterir.",
+    "honeypotField": "sirket_web_adresi"
+  },
+
+  "analytics": {
+    "gaMeasurementId": "",
+    "status": "pending",
+    "note": "GA4 Measurement ID (G-XXXX) girildiğinde, yalnızca çerez onayı verilmişse analytics yüklenir. Search Console doğrulaması için searchConsoleToken alanı kullanılabilir.",
+    "searchConsoleToken": ""
+  },
+
+  "hero": {
+    "video": {
+      "src": "",
+      "poster": "",
+      "status": "pending",
+      "note": "Kurumsal tanıtım filmi hazır olduğunda mp4/webm yolu girilecek; boşken sinematik jeneratif arka plan gösterilir."
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "_readme": "Grup şirketleri / iştirakler. Yeni iştirak eklemek için bu diziye yeni bir kayıt ekleyip `npm run build` çalıştırmanız yeterlidir; liste, ana sayfa panelleri, detay sayfası, menü ve sitemap otomatik oluşturulur. 'pending' işaretli bölümler veri girilene kadar sayfada görünmez.",
+  "items": [
+    {
+      "id": "omar-ahsap",
+      "order": 1,
+      "slug": { "tr": "omar-ahsap", "en": "omar-wood" },
+      "name": { "tr": "OMAR AHŞAP", "en": "OMAR WOOD" },
+      "sector": { "tr": "Mobilya ve Üretim", "en": "Furniture & Manufacturing" },
+      "sectorId": "mobilya-ve-uretim",
+      "accent": "#B4885A",
+      "theme": "wood",
+      "tagline": {
+        "tr": "Üretim gücünü tasarım ve işlevsellikle buluşturan mobilya çözümleri.",
+        "en": "Furniture solutions where manufacturing strength meets design and function."
+      },
+      "summary": {
+        "tr": "Mobilya üretimi, okul ve ofis mobilyaları, özel üretim mobilyalar, mutfak, iç mekân uygulamaları ve proje bazlı üretim çözümleri.",
+        "en": "Furniture manufacturing, school and office furniture, custom-made furniture, kitchens, interior applications and project-based production solutions."
+      },
+      "about": {
+        "tr": "OMAR AHŞAP; modern üretim hatları, malzeme bilgisi ve proje disiplinini bir araya getirerek okuldan ofise, konuttan ticari mekâna uzanan geniş bir yelpazede mobilya üretir. Seri üretim kabiliyetini özel tasarım taleplerine uyarlayan esnek yapısıyla, projeye özgü çözümleri ölçekli ve tekrarlanabilir kalitede hayata geçirir.",
+        "en": "OMAR WOOD combines modern production lines, material expertise and project discipline to manufacture furniture across a wide range — from schools to offices, from residences to commercial spaces. With a flexible structure that adapts serial production capability to bespoke design briefs, it delivers project-specific solutions at consistent, scalable quality."
+      },
+      "fields": [
+        { "tr": "Okul ve eğitim mobilyaları", "en": "School and education furniture" },
+        { "tr": "Ofis ve çalışma alanı mobilyaları", "en": "Office and workspace furniture" },
+        { "tr": "Özel üretim ve butik mobilya", "en": "Custom and bespoke furniture" },
+        { "tr": "Mutfak ve iç mekân uygulamaları", "en": "Kitchen and interior applications" },
+        { "tr": "Proje bazlı sözleşmeli üretim", "en": "Project-based contract manufacturing" }
+      ],
+      "capabilities": [
+        { "tr": "CNC destekli hassas üretim ve panel işleme", "en": "CNC-assisted precision manufacturing and panel processing" },
+        { "tr": "Projeden üretime tek çatı altında planlama", "en": "Design-to-production planning under one roof" },
+        { "tr": "Montaj ve anahtar teslim uygulama ekipleri", "en": "Assembly and turnkey installation teams" }
+      ],
+      "synergy": {
+        "tr": "OMART DESIGN'ın projelendirdiği mekânların mobilya ve iç mekân üretimini üstlenir; OMAR TRADECO üzerinden uluslararası pazarlara ulaşır.",
+        "en": "Manufactures furniture and interiors for spaces designed by OMART DESIGN, and reaches international markets through OMAR TRADECO."
+      },
+      "markets": { "status": "pending", "note": "Hizmet verilen pazarlar doğrulanınca eklenecek" },
+      "certificates": { "status": "pending", "note": "Sertifikalar doğrulanınca eklenecek" },
+      "gallery": { "status": "pending", "note": "Gerçek üretim/proje fotoğrafları eklenince galeri otomatik açılır", "images": [] },
+      "website": { "url": "", "status": "pending" },
+      "contact": { "email": "", "phone": "", "status": "pending" }
+    },
+    {
+      "id": "odak-global",
+      "order": 2,
+      "slug": { "tr": "odak-global", "en": "odak-global" },
+      "name": { "tr": "ODAK GLOBAL", "en": "ODAK GLOBAL" },
+      "sector": { "tr": "Ev Kimyasalları", "en": "Home Care Chemicals" },
+      "sectorId": "kimya-ve-ev-kimyasallari",
+      "accent": "#63ADA2",
+      "theme": "homecare",
+      "tagline": {
+        "tr": "Günlük yaşam için güvenilir, etkili ve yenilikçi kimyasal ürünler.",
+        "en": "Reliable, effective and innovative chemical products for everyday life."
+      },
+      "summary": {
+        "tr": "Ev kimyasalları, temizlik ve bakım ürünlerinin geliştirilmesi, üretimi, markalaştırılması ve ulusal/uluslararası pazarlara sunulması.",
+        "en": "Development, production, branding and distribution of home care, cleaning and maintenance products for national and international markets."
+      },
+      "about": {
+        "tr": "ODAK GLOBAL; ev kimyasalları alanında ürün geliştirmeden formülasyona, üretimden markalaşmaya uzanan bütünleşik bir yapıya sahiptir. Tüketici beklentilerini formülasyon bilgisiyle birleştirir; ürünlerini hem kendi markalarıyla hem de özel etiket iş birlikleriyle ulusal ve uluslararası pazarlara sunar.",
+        "en": "ODAK GLOBAL operates an integrated structure in home care chemicals — from product development and formulation to production and branding. It combines consumer insight with formulation expertise, bringing products to national and international markets both under its own brands and through private-label partnerships."
+      },
+      "fields": [
+        { "tr": "Temizlik ve bakım ürünleri geliştirme", "en": "Cleaning and care product development" },
+        { "tr": "Ev kimyasalları üretimi", "en": "Home care chemical production" },
+        { "tr": "Marka geliştirme ve özel etiket (private label)", "en": "Brand development and private label" },
+        { "tr": "Ulusal ve uluslararası dağıtım", "en": "National and international distribution" }
+      ],
+      "capabilities": [
+        { "tr": "Formülasyon geliştirme ve ürün testleri", "en": "Formulation development and product testing" },
+        { "tr": "Dolum, ambalaj ve etiketleme hatları", "en": "Filling, packaging and labelling lines" },
+        { "tr": "Pazara giriş ve marka konumlandırma desteği", "en": "Go-to-market and brand positioning support" }
+      ],
+      "synergy": {
+        "tr": "ART KİMYA'nın endüstriyel formülasyon bilgisinden beslenir; marka ve iletişim tarafında OMAR AJANS, ihracatta OMAR TRADECO ile çalışır.",
+        "en": "Draws on ART KİMYA's industrial formulation know-how, works with OMAR AJANS on brand and communication, and with OMAR TRADECO on exports."
+      },
+      "markets": { "status": "pending", "note": "Hizmet verilen pazarlar doğrulanınca eklenecek" },
+      "certificates": { "status": "pending", "note": "Sertifikalar doğrulanınca eklenecek" },
+      "gallery": { "status": "pending", "images": [] },
+      "website": { "url": "", "status": "pending" },
+      "contact": { "email": "", "phone": "", "status": "pending" }
+    },
+    {
+      "id": "omar-elektrik",
+      "order": 3,
+      "slug": { "tr": "omar-elektrik", "en": "omar-elektrik" },
+      "name": { "tr": "OMAR ELEKTRİK", "en": "OMAR ELEKTRİK" },
+      "sector": { "tr": "Elektrik ve Enerji", "en": "Electrical & Energy" },
+      "sectorId": "elektrik-ve-enerji",
+      "accent": "#D9A84E",
+      "theme": "energy",
+      "tagline": {
+        "tr": "Güvenli altyapı, güçlü mühendislik, sürdürülebilir enerji.",
+        "en": "Safe infrastructure, strong engineering, sustainable energy."
+      },
+      "summary": {
+        "tr": "Konut, ticari alan, sanayi tesisi ve kamu projelerine yönelik elektrik altyapısı, taahhüt, uygulama, otomasyon ve enerji çözümleri.",
+        "en": "Electrical infrastructure, contracting, implementation, automation and energy solutions for residential, commercial, industrial and public projects."
+      },
+      "about": {
+        "tr": "OMAR ELEKTRİK; konuttan sanayi tesisine, ticari alandan kamu projelerine kadar farklı ölçeklerde elektrik altyapısı kurar. Taahhütten uygulamaya, otomasyondan enerji verimliliğine uzanan hizmet yapısında güvenliği ve mühendislik disiplinini merkeze alır; projeleri yürürlükteki standartlara ve uzun ömürlü işletmeye uygun biçimde teslim eder.",
+        "en": "OMAR ELEKTRİK builds electrical infrastructure at every scale — from residences to industrial facilities, commercial spaces to public projects. Across contracting, implementation, automation and energy efficiency, it puts safety and engineering discipline at the centre, delivering projects built to current standards and long-term operation."
+      },
+      "fields": [
+        { "tr": "Elektrik taahhüt ve uygulama", "en": "Electrical contracting and implementation" },
+        { "tr": "Sanayi tesisi elektrik altyapısı", "en": "Industrial facility electrical infrastructure" },
+        { "tr": "Bina ve tesis otomasyonu", "en": "Building and facility automation" },
+        { "tr": "Enerji verimliliği ve sürdürülebilir enerji çözümleri", "en": "Energy efficiency and sustainable energy solutions" },
+        { "tr": "Zayıf akım ve güvenlik sistemleri", "en": "Low-voltage and security systems" }
+      ],
+      "capabilities": [
+        { "tr": "Proje, keşif ve mühendislik hesapları", "en": "Project design, survey and engineering calculations" },
+        { "tr": "Saha uygulama ve devreye alma ekipleri", "en": "Field implementation and commissioning teams" },
+        { "tr": "Bakım ve işletme desteği", "en": "Maintenance and operations support" }
+      ],
+      "synergy": {
+        "tr": "OMART DESIGN projelerinin elektrik ve otomasyon altyapısını üstlenir; grup üretim tesislerinin enerji verimliliği çalışmalarını yürütür.",
+        "en": "Delivers the electrical and automation infrastructure of OMART DESIGN projects and leads energy-efficiency work across the group's production facilities."
+      },
+      "markets": { "status": "pending" },
+      "certificates": { "status": "pending" },
+      "gallery": { "status": "pending", "images": [] },
+      "website": { "url": "", "status": "pending" },
+      "contact": { "email": "", "phone": "", "status": "pending" }
+    },
+    {
+      "id": "omar-ajans",
+      "order": 4,
+      "slug": { "tr": "omar-ajans", "en": "omar-ajans" },
+      "name": { "tr": "OMAR AJANS", "en": "OMAR AJANS" },
+      "sector": { "tr": "İletişim ve Marka Yönetimi", "en": "Communications & Brand Management" },
+      "sectorId": "medya-reklam-marka",
+      "accent": "#CE7059",
+      "theme": "creative",
+      "tagline": {
+        "tr": "Markaları görünür, güçlü ve değerli hâle getiren yaratıcı iletişim.",
+        "en": "Creative communication that makes brands visible, strong and valuable."
+      },
+      "summary": {
+        "tr": "Marka stratejisi, kurumsal kimlik, dijital iletişim, sosyal medya, reklam, içerik üretimi ve yaratıcı tasarım hizmetleri.",
+        "en": "Brand strategy, corporate identity, digital communication, social media, advertising, content production and creative design services."
+      },
+      "about": {
+        "tr": "OMAR AJANS; markaların stratejisini, kimliğini ve iletişim dilini tek bir bütün olarak ele alır. Kurumsal kimlik tasarımından dijital kampanyalara, sosyal medya yönetiminden içerik üretimine uzanan yapısıyla hem grup şirketlerinin hem de bağımsız müşterilerin markalarını ölçülebilir biçimde güçlendirir.",
+        "en": "OMAR AJANS treats a brand's strategy, identity and voice as a single whole. From corporate identity design to digital campaigns, social media management to content production, it strengthens the brands of both group companies and independent clients in measurable ways."
+      },
+      "fields": [
+        { "tr": "Marka stratejisi ve konumlandırma", "en": "Brand strategy and positioning" },
+        { "tr": "Kurumsal kimlik ve tasarım", "en": "Corporate identity and design" },
+        { "tr": "Dijital iletişim ve sosyal medya yönetimi", "en": "Digital communication and social media management" },
+        { "tr": "Reklam ve kampanya yönetimi", "en": "Advertising and campaign management" },
+        { "tr": "İçerik üretimi: video, fotoğraf, metin", "en": "Content production: video, photography, copy" }
+      ],
+      "capabilities": [
+        { "tr": "Strateji, tasarım ve prodüksiyonu tek ekipte toplayan yapı", "en": "Strategy, design and production in a single team" },
+        { "tr": "Çok kanallı kampanya kurgusu ve ölçümleme", "en": "Multi-channel campaign planning and measurement" }
+      ],
+      "synergy": {
+        "tr": "Grup şirketlerinin marka mimarisini ve iletişimini yönetir; ODAK GLOBAL ürünlerinin markalaşma süreçlerinde ve grup ihracat pazarlamasında görev alır.",
+        "en": "Manages the group's brand architecture and communications, and drives branding for ODAK GLOBAL products and the group's export marketing."
+      },
+      "markets": { "status": "pending" },
+      "certificates": { "status": "pending" },
+      "gallery": { "status": "pending", "images": [] },
+      "website": { "url": "", "status": "pending" },
+      "contact": { "email": "", "phone": "", "status": "pending" }
+    },
+    {
+      "id": "art-kimya",
+      "order": 5,
+      "slug": { "tr": "art-kimya", "en": "art-kimya" },
+      "name": { "tr": "ART KİMYA", "en": "ART KİMYA" },
+      "sector": { "tr": "Endüstriyel Kimya", "en": "Industrial Chemicals" },
+      "sectorId": "kimya-ve-ev-kimyasallari",
+      "accent": "#7D8FD4",
+      "theme": "chemistry",
+      "tagline": {
+        "tr": "Bilim, tecrübe ve teknolojiyle geliştirilen endüstriyel çözümler.",
+        "en": "Industrial solutions developed with science, experience and technology."
+      },
+      "summary": {
+        "tr": "Endüstriyel kimyasallar, özel formülasyonlar, yapı ve enerji sektörlerine yönelik teknik kimyasal çözümler.",
+        "en": "Industrial chemicals, custom formulations, and technical chemical solutions for the construction and energy sectors."
+      },
+      "about": {
+        "tr": "ART KİMYA; endüstriyel kimyasallar alanında özel formülasyon geliştiren, yapı ve enerji sektörlerinin teknik ihtiyaçlarına çözüm üreten bir kimya şirketidir. Laboratuvar disiplinini saha gerçekleriyle birleştirir; müşterilerinin üretim süreçlerine uyarlanmış, tekrarlanabilir ve belgelenebilir kimyasal çözümler sunar.",
+        "en": "ART KİMYA is a chemical company developing custom formulations in industrial chemicals and engineering solutions for the technical needs of the construction and energy sectors. It pairs laboratory discipline with field realities, delivering repeatable, documentable chemical solutions adapted to its customers' production processes."
+      },
+      "fields": [
+        { "tr": "Endüstriyel kimyasal üretimi", "en": "Industrial chemical production" },
+        { "tr": "Müşteriye özel formülasyon geliştirme", "en": "Custom formulation development" },
+        { "tr": "Yapı kimyasalları", "en": "Construction chemicals" },
+        { "tr": "Enerji sektörüne yönelik teknik çözümler", "en": "Technical solutions for the energy sector" }
+      ],
+      "capabilities": [
+        { "tr": "Ar-Ge ve formülasyon laboratuvarı", "en": "R&D and formulation laboratory" },
+        { "tr": "Numune, pilot üretim ve ölçeklendirme", "en": "Sampling, pilot production and scale-up" },
+        { "tr": "Teknik danışmanlık ve saha desteği", "en": "Technical consultancy and field support" }
+      ],
+      "synergy": {
+        "tr": "ODAK GLOBAL'in ürün geliştirme süreçlerine formülasyon desteği verir; OMAR ELEKTRİK ve OMART DESIGN projelerinde teknik kimyasal çözümler sağlar.",
+        "en": "Provides formulation support to ODAK GLOBAL's product development, and supplies technical chemical solutions to OMAR ELEKTRİK and OMART DESIGN projects."
+      },
+      "markets": { "status": "pending" },
+      "certificates": { "status": "pending" },
+      "gallery": { "status": "pending", "images": [] },
+      "website": { "url": "", "status": "pending" },
+      "contact": { "email": "", "phone": "", "status": "pending" }
+    },
+    {
+      "id": "omar-tradeco",
+      "order": 6,
+      "slug": { "tr": "omar-tradeco", "en": "omar-tradeco" },
+      "name": { "tr": "OMAR TRADECO", "en": "OMAR TRADECO" },
+      "sector": { "tr": "Uluslararası Ticaret", "en": "International Trade" },
+      "sectorId": "uluslararasi-ticaret",
+      "accent": "#6E9BB8",
+      "theme": "trade",
+      "tagline": {
+        "tr": "Yerel üretimi küresel pazarlarla buluşturan ticaret ağı.",
+        "en": "A trade network connecting local production with global markets."
+      },
+      "summary": {
+        "tr": "Uluslararası ticaret, ihracat, ithalat, pazar araştırması, tedarik ve yatırım geliştirme hizmetleri.",
+        "en": "International trade, export, import, market research, sourcing and investment development services."
+      },
+      "about": {
+        "tr": "OMAR TRADECO; grubun uluslararası ticaret ve yatırım geliştirme merkezidir. İhracat ve ithalat operasyonlarını, pazar araştırmalarını ve tedarik süreçlerini yönetir; yerel üreticilerin ürünlerini doğru pazarlara, doğru iş modelleriyle taşır. Uluslararası iş ağı sayesinde ticari ilişkileri uzun vadeli iş ortaklıklarına dönüştürür.",
+        "en": "OMAR TRADECO is the group's centre for international trade and investment development. It manages export and import operations, market research and sourcing, carrying local producers' products to the right markets with the right business models. Through its international network, it turns commercial relationships into long-term partnerships."
+      },
+      "fields": [
+        { "tr": "İhracat ve ithalat operasyonları", "en": "Export and import operations" },
+        { "tr": "Pazar araştırması ve pazara giriş stratejisi", "en": "Market research and market-entry strategy" },
+        { "tr": "Uluslararası tedarik ve satın alma", "en": "International sourcing and procurement" },
+        { "tr": "Yatırım geliştirme ve iş ortaklıkları", "en": "Investment development and partnerships" }
+      ],
+      "capabilities": [
+        { "tr": "Dış ticaret mevzuatı ve operasyon yönetimi", "en": "Foreign trade regulation and operations management" },
+        { "tr": "Lojistik ve tedarik zinciri koordinasyonu", "en": "Logistics and supply chain coordination" }
+      ],
+      "synergy": {
+        "tr": "OMAR AHŞAP, ODAK GLOBAL ve ART KİMYA'nın ürünlerini uluslararası pazarlara taşır; grubun Zürih bağlantısı üzerinden Avrupa iş ağını geliştirir.",
+        "en": "Carries the products of OMAR WOOD, ODAK GLOBAL and ART KİMYA to international markets, and grows the group's European network through its Zurich connection."
+      },
+      "markets": { "status": "pending" },
+      "certificates": { "status": "pending" },
+      "gallery": { "status": "pending", "images": [] },
+      "website": { "url": "", "status": "pending" },
+      "contact": { "email": "", "phone": "", "status": "pending" }
+    },
+    {
+      "id": "omart-design",
+      "order": 7,
+      "slug": { "tr": "omart-design", "en": "omart-design" },
+      "name": { "tr": "OMART DESIGN", "en": "OMART DESIGN" },
+      "sector": { "tr": "Mimari ve İç Mekân", "en": "Architecture & Interiors" },
+      "sectorId": "mimari-ve-ic-mekan",
+      "accent": "#B9AE9C",
+      "theme": "architecture",
+      "tagline": {
+        "tr": "Fikirleri yaşanabilir ve değerli mekânlara dönüştüren tasarım.",
+        "en": "Design that turns ideas into liveable, valuable spaces."
+      },
+      "summary": {
+        "tr": "Mimari tasarım, iç mimarlık, proje geliştirme, uygulama ve anahtar teslim mekân çözümleri.",
+        "en": "Architectural design, interior architecture, project development, implementation and turnkey space solutions."
+      },
+      "about": {
+        "tr": "OMART DESIGN; mimari tasarım ve iç mimarlığı proje geliştirme ve uygulama disipliniyle birleştirir. Konsept aşamasından anahtar teslimine kadar süreci tek elden yönetir; grubun üretim ve mühendislik kabiliyetlerini arkasına alarak tasarladığı mekânları aslına sadık biçimde hayata geçirir.",
+        "en": "OMART DESIGN unites architectural and interior design with project development and implementation discipline. It manages the process end to end, from concept to turnkey handover — and with the group's manufacturing and engineering capabilities behind it, builds the spaces it designs exactly as intended."
+      },
+      "fields": [
+        { "tr": "Mimari tasarım ve konsept geliştirme", "en": "Architectural design and concept development" },
+        { "tr": "İç mimarlık ve mekân tasarımı", "en": "Interior architecture and spatial design" },
+        { "tr": "Proje geliştirme ve uygulama yönetimi", "en": "Project development and implementation management" },
+        { "tr": "Anahtar teslim mekân çözümleri", "en": "Turnkey space solutions" }
+      ],
+      "capabilities": [
+        { "tr": "Konseptten uygulama projesine bütünleşik tasarım süreci", "en": "Integrated design process from concept to construction documents" },
+        { "tr": "Grup üretim gücüyle desteklenen uygulama", "en": "Implementation backed by the group's manufacturing strength" }
+      ],
+      "synergy": {
+        "tr": "Tasarladığı projelerde mobilya üretimini OMAR AHŞAP, elektrik ve otomasyonu OMAR ELEKTRİK üstlenir; böylece tasarım, üretim ve uygulama tek çatı altında ilerler.",
+        "en": "In its projects, OMAR WOOD manufactures the furniture and OMAR ELEKTRİK delivers electrical and automation works — design, production and implementation advance under one roof."
+      },
+      "markets": { "status": "pending" },
+      "certificates": { "status": "pending" },
+      "gallery": { "status": "pending", "images": [] },
+      "website": { "url": "", "status": "pending" },
+      "contact": { "email": "", "phone": "", "status": "pending" }
+    }
+  ]
+}

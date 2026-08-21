@@ -1,0 +1,25 @@
+{
+  "_readme": "Haberler ve gelişmeler. Yeni haber eklemek için kayıt ekleyin; liste, detay sayfası, Article schema ve sitemap otomatik oluşur. Kategoriler: yatirim, is-birligi, proje, fuar, ihracat, kurumsal. 'draft: true' kayıtlar showDraftBadges açıkken TASLAK rozetiyle yayınlanır.",
+  "items": [
+    {
+      "id": "kurumsal-web-sitesi-yayinda",
+      "slug": { "tr": "omar-group-kurumsal-web-sitesi-yayinda", "en": "omar-group-corporate-website-is-live" },
+      "date": "2026-08-21",
+      "category": "kurumsal",
+      "categoryLabel": { "tr": "Kurumsal", "en": "Corporate" },
+      "title": {
+        "tr": "OMAR GROUP kurumsal web sitesi yayında",
+        "en": "The OMAR GROUP corporate website is live"
+      },
+      "summary": {
+        "tr": "Grup şirketlerimizi, faaliyet alanlarımızı ve uluslararası vizyonumuzu tek çatı altında sunan yeni dijital merkezimiz yayına girdi.",
+        "en": "Our new digital hub is live — presenting our group companies, fields of activity and international vision under one roof."
+      },
+      "body": {
+        "tr": "OMAR GROUP'un yeni kurumsal web sitesi yayına girdi. Yeni dijital merkezimiz; yedi grup şirketimizi, faaliyet gösterdiğimiz sektörleri, kurumsal değerlerimizi ve uluslararası büyüme vizyonumuzu tek çatı altında sunuyor.\n\nSite; Türkçe ve İngilizce olarak yayınlanıyor, tüm cihazlarda hızlı ve erişilebilir bir deneyim sunacak şekilde geliştirildi. Grup şirketlerimize ait detay sayfaları, projeler portföyü ve haber merkezi düzenli olarak güncellenecek.\n\nİş birliği, tedarik ve yatırım fırsatları için İletişim sayfası üzerinden bize ulaşabilirsiniz.",
+        "en": "OMAR GROUP's new corporate website is live. Our new digital hub presents our seven group companies, the sectors we operate in, our corporate values and our international growth vision under one roof.\n\nThe site is published in Turkish and English, built for a fast, accessible experience on every device. Company detail pages, the project portfolio and the newsroom will be updated regularly.\n\nFor partnership, sourcing and investment opportunities, reach us via the Contact page."
+      },
+      "draft": false
+    }
+  ]
+}

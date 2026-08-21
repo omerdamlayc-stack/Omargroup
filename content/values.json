@@ -1,0 +1,68 @@
+{
+  "_readme": "Kurumsal değerler ve sürdürülebilirlik başlıkları. 'evidence' dizileri, her değer için ileride eklenecek ölçülebilir proje/veri alanlarıdır; kayıt eklendiğinde sürdürülebilirlik sayfasında ilgili değerin altında yayınlanır.",
+  "items": [
+    {
+      "id": "guven",
+      "title": { "tr": "Güven", "en": "Trust" },
+      "text": {
+        "tr": "Verdiğimiz sözü, imzaladığımız sözleşme kadar bağlayıcı sayarız. İş ortaklarımızla ilişkimizi şeffaf raporlama ve öngörülebilir teslimat üzerine kurarız.",
+        "en": "We treat our word as binding as our signature. We build partner relationships on transparent reporting and predictable delivery."
+      },
+      "evidence": []
+    },
+    {
+      "id": "kalite",
+      "title": { "tr": "Kalite", "en": "Quality" },
+      "text": {
+        "tr": "Kaliteyi son kontrolde değil, sürecin her adımında ararız. Üretimden hizmete tüm iş kollarında ölçülebilir standartlarla çalışırız.",
+        "en": "We pursue quality at every step of the process, not just at final inspection. Across manufacturing and services, we work to measurable standards."
+      },
+      "evidence": []
+    },
+    {
+      "id": "yenilikcilik",
+      "title": { "tr": "Yenilikçilik", "en": "Innovation" },
+      "text": {
+        "tr": "Formülasyondan üretim teknolojisine, tasarımdan dijital iletişime her alanda daha iyi bir yöntem olduğuna inanır, onu arar ve uygularız.",
+        "en": "From formulation to production technology, design to digital communication — we believe a better method always exists, and we look for it."
+      },
+      "evidence": []
+    },
+    {
+      "id": "surdurulebilirlik",
+      "title": { "tr": "Sürdürülebilirlik", "en": "Sustainability" },
+      "text": {
+        "tr": "Kaynak verimliliğini, enerji verimliliğini ve uzun ömürlü üretimi iş modelimizin parçası olarak görürüz. Hedefimiz; çevresel etkiyi ölçmek, raporlamak ve her yıl azaltmaktır.",
+        "en": "We see resource efficiency, energy efficiency and durable production as part of our business model. Our goal: measure, report and reduce environmental impact year on year."
+      },
+      "evidence": []
+    },
+    {
+      "id": "uzun-vadeli-ortaklik",
+      "title": { "tr": "Uzun Vadeli İş Ortaklığı", "en": "Long-Term Partnership" },
+      "text": {
+        "tr": "Tek seferlik işler değil, birlikte büyüyen ilişkiler kurarız. Tedarikçilerimizi ve müşterilerimizi ekosistemimizin parçası olarak görürüz.",
+        "en": "We build relationships that grow, not one-off transactions. Our suppliers and customers are part of our ecosystem."
+      },
+      "evidence": []
+    },
+    {
+      "id": "etik-yonetim",
+      "title": { "tr": "Etik Yönetim", "en": "Ethical Governance" },
+      "text": {
+        "tr": "Mevzuata tam uyum, adil rekabet ve hesap verebilirlik; tüm grup şirketlerinde geçerli ortak yönetim ilkelerimizdir.",
+        "en": "Full regulatory compliance, fair competition and accountability are shared governance principles across every group company."
+      },
+      "evidence": []
+    },
+    {
+      "id": "uluslararasi-standartlar",
+      "title": { "tr": "Uluslararası Standartlar", "en": "International Standards" },
+      "text": {
+        "tr": "Ürünlerimizi ve süreçlerimizi yalnızca yerel gereklilikler için değil, hedef pazarlarımızın uluslararası standartlarına göre kurgularız.",
+        "en": "We design our products and processes not only for local requirements but for the international standards of our target markets."
+      },
+      "evidence": []
+    }
+  ]
+}

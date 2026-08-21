@@ -1,0 +1,18 @@
+{
+  "_readme": "Seçkin projeler portföyü. SAHTE PROJE EKLEMEYİN. Gerçek proje verisi (ad, konum, yıl, şirket, görseller) doğrulanınca aşağıdaki şablonla kayıt ekleyin; liste, filtreler, detay sayfası ve sitemap otomatik oluşur. 'draft: true' işaretli projeler yalnızca showDraftBadges açıkken TASLAK rozetiyle görünür.",
+  "_template": {
+    "id": "ornek-proje",
+    "slug": { "tr": "ornek-proje", "en": "sample-project" },
+    "title": { "tr": "", "en": "" },
+    "location": { "tr": "", "en": "" },
+    "country": "TR",
+    "year": null,
+    "companyId": "omar-ahsap",
+    "sectorId": "mobilya-ve-uretim",
+    "summary": { "tr": "", "en": "" },
+    "body": { "tr": "", "en": "" },
+    "images": [],
+    "draft": true
+  },
+  "items": []
+}

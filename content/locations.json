@@ -1,0 +1,42 @@
+{
+  "_readme": "Ofisler ve lokasyonlar. Yeni ofis eklemek için kayıt ekleyin; harita, iletişim sayfası ve footer otomatik güncellenir. 'status: pending' alanlar (adres, telefon) doğrulanana kadar yayınlanmaz. lat/lon yalnızca harita yerleşimi içindir.",
+  "items": [
+    {
+      "id": "istanbul",
+      "city": { "tr": "İstanbul", "en": "Istanbul" },
+      "country": { "tr": "Türkiye", "en": "Türkiye" },
+      "role": { "tr": "Yönetim ve Koordinasyon", "en": "Management & Coordination" },
+      "lat": 41.01, "lon": 28.97,
+      "address": { "value": "", "status": "pending", "note": "Açık adres doğrulanınca girilecek" },
+      "phone": { "value": "", "status": "pending" },
+      "email": { "value": "", "status": "pending" },
+      "verified": true
+    },
+    {
+      "id": "corlu",
+      "city": { "tr": "Tekirdağ / Çorlu", "en": "Tekirdağ / Çorlu" },
+      "country": { "tr": "Türkiye", "en": "Türkiye" },
+      "role": { "tr": "Üretim Operasyonları", "en": "Production Operations" },
+      "lat": 41.16, "lon": 27.80,
+      "address": { "value": "", "status": "pending" },
+      "phone": { "value": "", "status": "pending" },
+      "email": { "value": "", "status": "pending" },
+      "verified": true
+    },
+    {
+      "id": "zurich",
+      "city": { "tr": "Zürih", "en": "Zurich" },
+      "country": { "tr": "İsviçre", "en": "Switzerland" },
+      "role": { "tr": "Uluslararası İş Geliştirme", "en": "International Business Development" },
+      "lat": 47.37, "lon": 8.54,
+      "address": { "value": "", "status": "pending" },
+      "phone": { "value": "", "status": "pending" },
+      "email": { "value": "", "status": "pending" },
+      "verified": true
+    }
+  ],
+  "markets": {
+    "_note": "Faaliyet gösterilen pazarlar/ülkeler doğrulanınca buraya eklenecek; harita üzerinde ikincil noktalar olarak gösterilir.",
+    "items": []
+  }
+}

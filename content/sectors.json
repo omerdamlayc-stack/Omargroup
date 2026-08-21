@@ -1,0 +1,82 @@
+{
+  "_readme": "Faaliyet alanları. companyIds, subsidiaries.json'daki id alanlarına referans verir. Yeni sektör eklemek için kayıt ekleyin; faaliyet alanları sayfası ve ana sayfa bölümü otomatik güncellenir.",
+  "items": [
+    {
+      "id": "mobilya-ve-uretim",
+      "slug": { "tr": "mobilya-ve-uretim", "en": "furniture-and-manufacturing" },
+      "title": { "tr": "Mobilya ve Üretim", "en": "Furniture & Manufacturing" },
+      "theme": "wood",
+      "summary": {
+        "tr": "Okul, ofis, konut ve ticari mekânlar için seri ve özel üretim mobilya; proje bazlı sözleşmeli üretim kabiliyeti.",
+        "en": "Serial and custom furniture for schools, offices, residences and commercial spaces; project-based contract manufacturing capability."
+      },
+      "companyIds": ["omar-ahsap"]
+    },
+    {
+      "id": "mimari-ve-ic-mekan",
+      "slug": { "tr": "mimari-ve-ic-mekan", "en": "architecture-and-interiors" },
+      "title": { "tr": "Mimari ve İç Mekân", "en": "Architecture & Interiors" },
+      "theme": "architecture",
+      "summary": {
+        "tr": "Mimari tasarım, iç mimarlık ve anahtar teslim mekân çözümleri; konseptten uygulamaya bütünleşik proje yönetimi.",
+        "en": "Architectural design, interior architecture and turnkey space solutions; integrated project management from concept to build."
+      },
+      "companyIds": ["omart-design"]
+    },
+    {
+      "id": "elektrik-ve-enerji",
+      "slug": { "tr": "elektrik-ve-enerji", "en": "electrical-and-energy" },
+      "title": { "tr": "Elektrik ve Enerji", "en": "Electrical & Energy" },
+      "theme": "energy",
+      "summary": {
+        "tr": "Konuttan sanayi tesisine elektrik altyapısı, taahhüt, otomasyon ve enerji verimliliği uygulamaları.",
+        "en": "Electrical infrastructure from residences to industrial plants; contracting, automation and energy-efficiency applications."
+      },
+      "companyIds": ["omar-elektrik"]
+    },
+    {
+      "id": "kimya-ve-ev-kimyasallari",
+      "slug": { "tr": "kimya-ve-ev-kimyasallari", "en": "chemicals-and-home-care" },
+      "title": { "tr": "Kimya ve Ev Kimyasalları", "en": "Chemicals & Home Care" },
+      "theme": "chemistry",
+      "summary": {
+        "tr": "Endüstriyel kimyasallar ve özel formülasyonlardan ev bakım ürünlerine uzanan, laboratuvar disiplinli üretim.",
+        "en": "Laboratory-driven production spanning industrial chemicals, custom formulations and home care products."
+      },
+      "companyIds": ["art-kimya", "odak-global"]
+    },
+    {
+      "id": "uluslararasi-ticaret",
+      "slug": { "tr": "uluslararasi-ticaret", "en": "international-trade" },
+      "title": { "tr": "Uluslararası Ticaret", "en": "International Trade" },
+      "theme": "trade",
+      "summary": {
+        "tr": "İhracat, ithalat, pazar araştırması ve tedarik; yerel üretimi küresel pazarlara taşıyan ticaret operasyonları.",
+        "en": "Export, import, market research and sourcing; trade operations carrying local production to global markets."
+      },
+      "companyIds": ["omar-tradeco"]
+    },
+    {
+      "id": "medya-reklam-marka",
+      "slug": { "tr": "medya-reklam-ve-marka-yonetimi", "en": "media-advertising-and-brand" },
+      "title": { "tr": "Medya, Reklam ve Marka Yönetimi", "en": "Media, Advertising & Brand Management" },
+      "theme": "creative",
+      "summary": {
+        "tr": "Marka stratejisi, kurumsal kimlik, dijital iletişim ve içerik üretimi; markaları büyüten yaratıcı hizmetler.",
+        "en": "Brand strategy, corporate identity, digital communication and content production; creative services that grow brands."
+      },
+      "companyIds": ["omar-ajans"]
+    },
+    {
+      "id": "yatirim-ve-proje-gelistirme",
+      "slug": { "tr": "yatirim-ve-proje-gelistirme", "en": "investment-and-project-development" },
+      "title": { "tr": "Yatırım ve Proje Geliştirme", "en": "Investment & Project Development" },
+      "theme": "investment",
+      "summary": {
+        "tr": "Grup vizyonu doğrultusunda yeni yatırımların, iş ortaklıklarının ve sektörler arası projelerin geliştirilmesi.",
+        "en": "Development of new investments, partnerships and cross-sector projects in line with the group vision."
+      },
+      "companyIds": ["omar-tradeco", "omart-design"]
+    }
+  ]
+}

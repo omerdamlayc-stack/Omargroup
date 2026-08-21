@@ -1,0 +1,58 @@
+{
+  "_readme": "Kurumsal göstergeler. 'verified: false' olan kayıtlar sitede GÖSTERİLMEZ; gerçek veri doğrulanınca value girin ve verified: true yapın. Sahte sayı yayınlamayın.",
+  "items": [
+    {
+      "id": "sectors",
+      "value": 7,
+      "suffix": "",
+      "label": { "tr": "Faaliyet Sektörü", "en": "Sectors of Activity" },
+      "verified": true
+    },
+    {
+      "id": "companies",
+      "value": 7,
+      "suffix": "",
+      "label": { "tr": "Grup Şirketi", "en": "Group Companies" },
+      "verified": true
+    },
+    {
+      "id": "offices",
+      "value": 3,
+      "suffix": "",
+      "label": { "tr": "Ofis Lokasyonu", "en": "Office Locations" },
+      "verified": true
+    },
+    {
+      "id": "countries",
+      "value": null,
+      "suffix": "+",
+      "label": { "tr": "Hizmet Verilen Ülke", "en": "Countries Served" },
+      "verified": false,
+      "note": "Veri bekleniyor — ihracat/operasyon kayıtlarından doğrulanacak"
+    },
+    {
+      "id": "projects",
+      "value": null,
+      "suffix": "+",
+      "label": { "tr": "Tamamlanan Proje", "en": "Completed Projects" },
+      "verified": false,
+      "note": "Veri bekleniyor — grup şirketlerinden konsolide edilecek"
+    },
+    {
+      "id": "production-area",
+      "value": null,
+      "suffix": " m²",
+      "label": { "tr": "Üretim Alanı", "en": "Production Area" },
+      "verified": false,
+      "note": "Veri bekleniyor — tesis ölçümlerinden doğrulanacak"
+    },
+    {
+      "id": "experience",
+      "value": null,
+      "suffix": "",
+      "label": { "tr": "Yıllık Deneyim", "en": "Years of Experience" },
+      "verified": false,
+      "note": "Veri bekleniyor — kuruluş tarihçesinden doğrulanacak"
+    }
+  ]
+}

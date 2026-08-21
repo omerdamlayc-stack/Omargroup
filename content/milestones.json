@@ -1,0 +1,4 @@
+{
+  "_readme": "Tarihçe ve kilometre taşları. Yıllar ve olaylar kurumsal arşivden DOĞRULANMADAN yayınlanmamalıdır. Kayıt formatı: { year, title: {tr,en}, text: {tr,en}, companyId (ops.) }. items boş olduğu sürece tarihçe sayfası zarif bir 'hazırlanıyor' anlatısı gösterir.",
+  "items": []
+}
