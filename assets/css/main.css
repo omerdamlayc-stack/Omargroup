@@ -166,6 +166,17 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); }
 .brand .logo-mark { color: var(--gold); flex: none; }
+
+/* Sayfa açılışında rafine logo animasyonu: halka çizilir, işaretler sırayla belirir */
+@media (prefers-reduced-motion: no-preference) {
+  .site-header .logo-ring { stroke-dasharray: 100; stroke-dashoffset: 100; animation: logoRing 0.95s var(--ease) 0.1s forwards; }
+  .site-header .logo-core { opacity: 0; animation: logoCore 0.6s var(--ease) 0.7s forwards; }
+  .site-header .logo-tick { opacity: 0; animation: logoIn 0.4s var(--ease) forwards; animation-delay: calc(0.5s + var(--i, 0) * 65ms); }
+  .site-header .brand-word { opacity: 0; animation: logoIn 0.9s var(--ease) 0.4s forwards; }
+}
+@keyframes logoRing { to { stroke-dashoffset: 0; } }
+@keyframes logoCore { to { opacity: 0.55; } }
+@keyframes logoIn { to { opacity: 1; } }
 .brand-word {
   font-family: var(--font-display); font-size: 21px; letter-spacing: 0.14em; line-height: 1;
   display: inline-flex; align-items: baseline; gap: 7px; white-space: nowrap;
@@ -256,8 +267,18 @@ h1, h2, h3, h4, p { margin: 0; }
   position: absolute; inset: -6% -6% -6% 20%;
   opacity: 0; transition: opacity 1.8s var(--ease);
 }
-.hero__art.is-active { opacity: 0.5; }
+.hero__art.is-active { opacity: 0.58; }
 .hero__art svg { width: 100%; height: 100%; }
+
+/* Sinematik his: sanat katmanı çok yavaş kayar ve yaklaşır (Ken Burns) */
+@media (prefers-reduced-motion: no-preference) {
+  .hero__art svg { animation: heroDrift 28s ease-in-out infinite alternate; transform-origin: 62% 38%; will-change: transform; }
+  .hero__art:nth-child(even) svg { animation-duration: 34s; animation-direction: alternate-reverse; }
+}
+@keyframes heroDrift {
+  from { transform: scale(1.03) translate(-0.7%, 0.5%); }
+  to { transform: scale(1.11) translate(0.9%, -0.9%); }
+}
 .hero__shade {
   position: absolute; inset: 0;
   background:
@@ -376,19 +397,21 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* ---------- Sektör kartları (ana sayfa) ---------- */
 .sector-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-.sector-card { background: var(--bg); border: 1px solid var(--line-soft); border-radius: 6px; padding: 34px 30px 30px; transition: background 0.35s var(--ease), border-color 0.35s var(--ease); position: relative; }
-.sector-card:hover { background: var(--bg-2); border-color: var(--gold-line); }
-.sector-card__icon { color: var(--gold); display: inline-block; margin-bottom: 20px; }
+.sector-card { --accent: var(--gold); background: var(--bg); border: 1px solid var(--line-soft); border-radius: 6px; padding: 34px 30px 30px; transition: background 0.35s var(--ease), border-color 0.35s var(--ease); position: relative; }
+.sector-card:hover { background: var(--bg-2); border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
+.sector-card__icon { color: var(--gold); display: inline-block; margin-bottom: 20px; transition: color 0.35s var(--ease); }
+.sector-card:hover .sector-card__icon { color: var(--accent); }
 .sector-card__title { font-family: var(--font-display); font-weight: 400; font-size: 20px; margin-bottom: 10px; }
 .sector-card__text { color: var(--ink-dim); font-size: 14.5px; }
 .sector-card__cos { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line-soft); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .sector-card__coslabel { font-size: 10.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-dim); margin-right: 4px; }
 .sector-card__co {
-  font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--gold);
-  border: 1px solid var(--gold-line); border-radius: 20px; padding: 4px 12px;
-  transition: background 0.25s var(--ease), color 0.25s var(--ease);
+  font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--accent, var(--gold));
+  border: 1px solid color-mix(in srgb, var(--accent, var(--gold)) 45%, transparent);
+  border-radius: 20px; padding: 4px 12px;
+  transition: background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
 }
-.sector-card__co:hover { background: var(--gold); color: #16120A; }
+.sector-card__co:hover { background: var(--accent, var(--gold)); border-color: var(--accent, var(--gold)); color: #16120A; }
 
 /* ---------- Sinerji ---------- */
 .synergy-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(36px, 5vw, 80px); align-items: center; }

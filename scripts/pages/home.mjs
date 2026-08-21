@@ -100,12 +100,14 @@ export function homePage(ctx, lang) {
   /* --- Faaliyet alanları --- */
   const sectorCards = sectors.items
     .map((sec) => {
-      const rel = sec.companies
+      const relCos = sec.companies
         .map((cid) => companies.find((c) => c.id === cid))
-        .filter(Boolean)
-        .map((c) => `<a class="sector-card__co" href="${companyPath(c, lang)}">${esc(t(c.name, lang))}</a>`)
+        .filter(Boolean);
+      const rel = relCos
+        .map((c) => `<a class="sector-card__co" href="${companyPath(c, lang)}" style="--accent:${c.accent}">${esc(t(c.name, lang))}</a>`)
         .join('');
-      return `<div class="sector-card" data-reveal>
+      const accent = relCos[0]?.accent;
+      return `<div class="sector-card" data-reveal${accent ? ` style="--accent:${accent}"` : ''}>
       <span class="sector-card__icon">${icon(sec.icon, 26)}</span>
       <h3 class="sector-card__title">${esc(t(sec.title, lang))}</h3>
       <p class="sector-card__text">${esc(t(sec.text, lang))}</p>

@@ -1,10 +1,11 @@
 # OMAR GROUP — Decap CMS yapılandırması
 # Not: Panelin çalışması için GitHub OAuth bağlantısı gerekir (bkz. README.md).
 
+# branch: sitenin yayınlandığı dalı gösterir; dal adı değişirse burayı güncelleyin.
 backend:
   name: github
   repo: omerdamlayc-stack/Omargroup
-  branch: main
+  branch: claude/omar-group-corporate-website-qhxbmd
 
 media_folder: "assets/img/uploads"
 public_folder: "/assets/img/uploads"

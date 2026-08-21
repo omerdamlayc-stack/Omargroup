@@ -228,9 +228,9 @@ export function monogram(size = 40, cls = 'logo-mark') {
     const a = -Math.PI / 2 + (i / 7) * Math.PI * 2;
     const x1 = c + (r1 + 2.4) * Math.cos(a), y1 = c + (r1 + 2.4) * Math.sin(a);
     const x2 = c + (r1 + 6.4) * Math.cos(a), y2 = c + (r1 + 6.4) * Math.sin(a);
-    ticks += `<line x1="${f2(x1)}" y1="${f2(y1)}" x2="${f2(x2)}" y2="${f2(y2)}" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>`;
+    ticks += `<line x1="${f2(x1)}" y1="${f2(y1)}" x2="${f2(x2)}" y2="${f2(y2)}" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" class="logo-tick" style="--i:${i}"/>`;
   }
-  return `<svg class="${cls}" width="${size}" height="${size}" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="${c}" cy="${c}" r="${r1}" stroke="currentColor" stroke-width="2"/><circle cx="${c}" cy="${c}" r="${r2}" stroke="currentColor" stroke-width="1" opacity="0.55"/>${ticks}</svg>`;
+  return `<svg class="${cls}" width="${size}" height="${size}" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle class="logo-ring" cx="${c}" cy="${c}" r="${r1}" stroke="currentColor" stroke-width="2" pathLength="100"/><circle class="logo-core" cx="${c}" cy="${c}" r="${r2}" stroke="currentColor" stroke-width="1" opacity="0.55"/>${ticks}</svg>`;
 }
 
 // Favicon: koyu zemin üzerinde altın monogram (bağımsız dosya)
@@ -280,12 +280,26 @@ export function icon(name, size = 24, cls = 'icon') {
 export function worldPanel(locations, lang, tFn) {
   const W = 1200, H = 520;
   let out = '';
+  // Atmosfer: işaretlerin ağırlık merkezinde yumuşak altın ışıma
+  out += `<defs><radialGradient id="wp-glow" cx="0.62" cy="0.55" r="0.7"><stop offset="0%" stop-color="${GOLD}" stop-opacity="0.09"/><stop offset="55%" stop-color="${GOLD}" stop-opacity="0.03"/><stop offset="100%" stop-color="${GOLD}" stop-opacity="0"/></radialGradient></defs>`;
+  out += `<rect width="${W}" height="${H}" fill="url(#wp-glow)"/>`;
   // Graticule
   for (let i = 1; i < 12; i++) {
     out += `<line x1="${(W / 12) * i}" y1="0" x2="${(W / 12) * i}" y2="${H}" stroke="currentColor" stroke-width="0.6" opacity="0.10"/>`;
   }
   for (let i = 1; i < 6; i++) {
     out += `<line x1="0" y1="${(H / 6) * i}" x2="${W}" y2="${(H / 6) * i}" stroke="currentColor" stroke-width="0.6" opacity="0.10"/>`;
+  }
+  // Küresel eğrilik hissi: panoyu kat eden çok soluk büyük daire yayları
+  for (let i = 0; i < 3; i++) {
+    const y0 = H * (0.30 + i * 0.22);
+    out += `<path d="M -40 ${f2(y0 + 60)} Q ${W / 2} ${f2(y0 - 110)}, ${W + 40} ${f2(y0 + 60)}" stroke="currentColor" stroke-width="0.7" opacity="${f2(0.09 - i * 0.02)}"/>`;
+  }
+  // Çerçeve kadran işaretleri (üst ve alt kenar)
+  for (let i = 1; i < 24; i++) {
+    const x = (W / 24) * i;
+    out += `<line x1="${x}" y1="0" x2="${x}" y2="${i % 2 ? 5 : 9}" stroke="currentColor" stroke-width="0.8" opacity="0.22"/>`;
+    out += `<line x1="${x}" y1="${H}" x2="${x}" y2="${H - (i % 2 ? 5 : 9)}" stroke="currentColor" stroke-width="0.8" opacity="0.22"/>`;
   }
   // Lon/lat → pano koordinatı (Avrupa/Anadolu odaklı pencere: lon 4..34, lat 50..38)
   const px = (lon) => ((lon - 4) / 30) * W * 0.72 + W * 0.14;
