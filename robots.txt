@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /panel
+
+# Alan adı bağlandığında bu adresi güncelleyin
+Sitemap: https://omargroup.vercel.app/sitemap.xml

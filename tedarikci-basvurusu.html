@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tedarikçi Başvurusu — OMAR GROUP</title>
+<meta name="description" content="OMAR GROUP tedarikçi ağına katılın: hammadde, yarı mamul, hizmet ve lojistik alanlarında iş birliği başvurusu.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0E13">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OMAR GROUP">
+<meta property="og:title" content="Tedarikçi Başvurusu — OMAR GROUP">
+<meta property="og:description" content="OMAR GROUP tedarikçi ağına başvuru.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://omargroup.vercel.app/"},
+ {"@type":"ListItem","position":2,"name":"Tedarikçi Başvurusu","item":"https://omargroup.vercel.app/tedarikci-basvurusu"}]}
+</script>
+</head>
+<body data-page="contact">
+
+<main id="icerik">
+
+  <section class="page-hero">
+    <div class="atm atm--trade" style="position:absolute;inset:0;z-index:-2" aria-hidden="true"></div>
+    <div class="page-hero-veil" aria-hidden="true"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="İçerik haritası">
+        <a href="/" data-i18n="nav.home">Ana Sayfa</a><span class="sep">/</span>
+        <span aria-current="page" data-i18n="nav.supplier">Tedarikçi Başvurusu</span>
+      </nav>
+      <span class="eyebrow" data-i18n="nav.supplier">Tedarikçi Başvurusu</span>
+      <h1 class="display-lg" data-i18n="supplier.title">Tedarik ağımıza katılın</h1>
+      <p class="lead" data-i18n="supplier.lead">Hammadde, yarı mamul, hizmet ve lojistik alanlarında; kaliteyi ve sürekliliği önceleyen tedarikçilerle uzun vadeli ilişkiler kuruyoruz.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="eyebrow rv" data-i18n="supplier.how.eyebrow">Süreç</span>
+          <h2 class="display-md rv rv-d1" data-i18n="supplier.how.title">Başvurunuz nasıl değerlendirilir?</h2>
+          <div class="prose rv rv-d2" style="margin-top:26px">
+            <ol>
+              <li data-i18n="supplier.how.s1">Başvurunuz ilgili grup şirketinin satın alma ekibine yönlendirilir.</li>
+              <li data-i18n="supplier.how.s2">Kalite, kapasite ve uyum kriterlerine göre ön değerlendirme yapılır.</li>
+              <li data-i18n="supplier.how.s3">Uygun bulunan başvurular için numune ve/veya saha değerlendirme süreci başlatılır.</li>
+              <li data-i18n="supplier.how.s4">Onaylanan tedarikçiler, ihtiyaç doğduğunda teklif süreçlerine davet edilir.</li>
+            </ol>
+          </div>
+        </div>
+        <form class="form-shell rv rv-d2" data-form novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="t-firma"><span data-i18n="form.company">Kurum / Şirket</span> <span class="req">*</span></label>
+              <input id="t-firma" name="company" type="text" required autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="t-ad"><span data-i18n="form.name">Ad Soyad</span> <span class="req">*</span></label>
+              <input id="t-ad" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="t-eposta"><span data-i18n="form.email">E-posta</span> <span class="req">*</span></label>
+              <input id="t-eposta" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="t-tel" data-i18n="form.phone">Telefon</label>
+              <input id="t-tel" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="t-ulke" data-i18n="form.country">Ülke</label>
+              <input id="t-ulke" name="country" type="text" autocomplete="country-name">
+            </div>
+            <div class="field">
+              <label for="t-kategori" data-i18n="form.products">Ürün / Hizmet Kategorisi</label>
+              <select id="t-kategori" name="category">
+                <option value="ahsap">Ahşap / Panel / Mobilya Bileşenleri</option>
+                <option value="kimya">Kimyasal Hammadde / Ambalaj</option>
+                <option value="elektrik">Elektrik Malzemeleri</option>
+                <option value="yapi">Yapı / İç Mekân Malzemeleri</option>
+                <option value="lojistik">Lojistik / Depolama</option>
+                <option value="hizmet">Profesyonel Hizmetler</option>
+                <option value="diger">Diğer</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="t-mesaj"><span data-i18n="form.message">Mesajınız</span> <span class="req">*</span></label>
+              <textarea id="t-mesaj" name="message" required></textarea>
+            </div>
+            <p class="hp-field" aria-hidden="true"><label>Web sitesi<input type="text" name="web_site" tabindex="-1" autocomplete="off"></label></p>
+            <div class="consent-row">
+              <input id="t-riza" name="consent" type="checkbox" required>
+              <label for="t-riza"><span data-i18n="form.consent">Kişisel verilerimin, Aydınlatma Metni kapsamında başvurumun değerlendirilmesi amacıyla işlenmesine açık rıza veriyorum.</span> <a href="/aydinlatma-metni" data-i18n="footer.disclosure">Aydınlatma Metni</a></label>
+            </div>
+            <div class="form-status" role="status" aria-live="polite"></div>
+            <div class="field--full">
+              <button class="btn btn--solid" type="submit"><span data-i18n="form.send">Gönder</span> <span class="arr">→</span></button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

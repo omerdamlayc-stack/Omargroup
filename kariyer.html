@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kariyer — OMAR GROUP</title>
+<meta name="description" content="OMAR GROUP'ta kariyer: açık pozisyonlar ve genel başvuru. Üretimden tasarıma, mühendislikten uluslararası ticarete uzanan kariyer alanları.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0B0E13">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OMAR GROUP">
+<meta property="og:title" content="Kariyer — OMAR GROUP">
+<meta property="og:description" content="Açık pozisyonlar ve genel başvuru.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+ {"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://omargroup.vercel.app/"},
+ {"@type":"ListItem","position":2,"name":"Kariyer","item":"https://omargroup.vercel.app/kariyer"}]}
+</script>
+</head>
+<body data-page="corporate">
+
+<main id="icerik">
+
+  <section class="page-hero">
+    <div class="atm atm--group" style="position:absolute;inset:0;z-index:-2" aria-hidden="true"></div>
+    <div class="page-hero-veil" aria-hidden="true"></div>
+    <div class="hero-grain" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="İçerik haritası">
+        <a href="/" data-i18n="nav.home">Ana Sayfa</a><span class="sep">/</span>
+        <span data-i18n="nav.corporate">Kurumsal</span><span class="sep">/</span>
+        <span aria-current="page" data-i18n="nav.career">Kariyer</span>
+      </nav>
+      <span class="eyebrow" data-i18n="nav.career">Kariyer</span>
+      <h1 class="display-lg" data-i18n="career.title">Geleceği birlikte üretelim</h1>
+      <p class="lead" data-i18n="career.lead">Üretimden tasarıma, mühendislikten uluslararası ticarete uzanan yapımızda farklı disiplinlerden yeteneklerle çalışıyoruz.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow rv" data-i18n="career.jobs.eyebrow">Açık Pozisyonlar</span>
+        <h2 class="display-md rv rv-d1" data-i18n="career.jobs.title">Şu anda aradıklarımız</h2>
+      </div>
+      <div data-mount="jobs"></div>
+    </div>
+  </section>
+
+  <section class="section" id="basvuru" style="padding-top:0">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="eyebrow rv" data-i18n="career.form.eyebrow">Genel Başvuru</span>
+          <h2 class="display-md rv rv-d1" data-i18n="career.form.title">Bize kendinizden bahsedin</h2>
+          <p class="lead rv rv-d2" style="margin-top:22px" data-i18n="career.form.sub">Açık pozisyon olmasa da yetkinliğinize uygun bir ihtiyaç doğduğunda değerlendirilmek üzere başvurunuzu bırakabilirsiniz.</p>
+        </div>
+        <form class="form-shell rv rv-d2" data-form novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="k-ad"><span data-i18n="form.name">Ad Soyad</span> <span class="req">*</span></label>
+              <input id="k-ad" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="k-eposta"><span data-i18n="form.email">E-posta</span> <span class="req">*</span></label>
+              <input id="k-eposta" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="k-tel" data-i18n="form.phone">Telefon</label>
+              <input id="k-tel" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="k-alan" data-i18n="form.position">İlgilendiğiniz Alan</label>
+              <select id="k-alan" name="area">
+                <option value="uretim">Üretim / Mobilya</option>
+                <option value="mimari">Mimari / İç Mekân</option>
+                <option value="elektrik">Elektrik / Enerji</option>
+                <option value="kimya">Kimya</option>
+                <option value="ticaret">Uluslararası Ticaret</option>
+                <option value="iletisim">İletişim / Ajans</option>
+                <option value="merkez">Grup Merkezi / Yönetim</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="k-cv" data-i18n="form.cv">Özgeçmiş bağlantısı (LinkedIn, portfolyo vb.)</label>
+              <input id="k-cv" name="cv" type="url" placeholder="https://">
+            </div>
+            <div class="field field--full">
+              <label for="k-mesaj"><span data-i18n="form.message">Mesajınız</span> <span class="req">*</span></label>
+              <textarea id="k-mesaj" name="message" required></textarea>
+            </div>
+            <p class="hp-field" aria-hidden="true"><label>Web sitesi<input type="text" name="web_site" tabindex="-1" autocomplete="off"></label></p>
+            <div class="consent-row">
+              <input id="k-riza" name="consent" type="checkbox" required>
+              <label for="k-riza"><span data-i18n="form.consent">Kişisel verilerimin, Aydınlatma Metni kapsamında başvurumun değerlendirilmesi amacıyla işlenmesine açık rıza veriyorum.</span> <a href="/aydinlatma-metni" data-i18n="footer.disclosure">Aydınlatma Metni</a></label>
+            </div>
+            <div class="form-status" role="status" aria-live="polite"></div>
+            <div class="field--full">
+              <button class="btn btn--solid" type="submit"><span data-i18n="form.send">Gönder</span> <span class="arr">→</span></button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>

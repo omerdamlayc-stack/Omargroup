@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-label="OMAR GROUP">
+  <!--
+    OMAR GROUP dijital logo (geçici kurumsal dizgi).
+    Mevcut resmi logo dosyası temin edildiğinde bu dosyayı
+    aynı adla değiştirmeniz yeterlidir.
+  -->
+  <g fill="none">
+    <circle cx="32" cy="32" r="27" stroke="#EDE8DD" stroke-opacity=".55" stroke-width="1.2"/>
+    <g stroke="#C9A96A" stroke-width="1.7" stroke-linecap="round">
+      <line x1="32" y1="14.6" x2="32" y2="9.2"/>
+      <line x1="45.6" y1="21.2" x2="49.8" y2="17.8"/>
+      <line x1="49" y1="35.9" x2="54.2" y2="37.1"/>
+      <line x1="39.5" y1="47.7" x2="41.8" y2="52.5"/>
+      <line x1="24.5" y1="47.7" x2="22.2" y2="52.5"/>
+      <line x1="15" y1="35.9" x2="9.8" y2="37.1"/>
+      <line x1="18.4" y1="21.2" x2="14.2" y2="17.8"/>
+    </g>
+    <circle cx="32" cy="32" r="10" stroke="#C9A96A" stroke-width="1.7"/>
+  </g>
+  <text x="76" y="37" font-family="Cormorant Garamond, Times New Roman, serif" font-size="27" letter-spacing="8" fill="#EDE8DD">OMAR</text>
+  <text x="78" y="52" font-family="Manrope, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="11" fill="#C9A96A">GROUP</text>
+</svg>
