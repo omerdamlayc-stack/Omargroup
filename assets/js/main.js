@@ -91,15 +91,20 @@
   }
 
   /* ---------- Sayaçlar ---------- */
+  function formatCount(n) {
+    var sep = lang === 'tr' ? '.' : ',';
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+  }
   function animateCount(el) {
     var target = parseFloat(el.getAttribute('data-count'));
-    if (!isFinite(target) || reduceMotion) { el.textContent = String(target); return; }
+    if (!isFinite(target)) return;
+    if (reduceMotion) { el.textContent = formatCount(Math.round(target)); return; }
     var start = null, dur = 1600;
     function step(ts) {
       if (!start) start = ts;
       var p = Math.min((ts - start) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = String(Math.round(target * eased)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      el.textContent = formatCount(Math.round(target * eased));
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -334,15 +339,6 @@
     window.gtag('config', id, { anonymize_ip: true });
   }
 
-  /* ---------- Sayfa geçişleri (View Transitions) ---------- */
-  if (document.startViewTransition && !reduceMotion) {
-    doc.addEventListener('click', function (e) {
-      var a = e.target.closest('a[href]');
-      if (!a || a.target || a.hasAttribute('download') || e.metaKey || e.ctrlKey || e.shiftKey) return;
-      var url = new URL(a.href, location.href);
-      if (url.origin !== location.origin || (url.pathname === location.pathname && url.hash)) return;
-      e.preventDefault();
-      document.startViewTransition(function () { location.href = a.href; });
-    });
-  }
+  /* Sayfa geçişleri: CSS @view-transition (main.css) tarayıcı tarafından yönetilir;
+     JS ile gezinmeyi ele geçirmek gerekmez. */
 })();

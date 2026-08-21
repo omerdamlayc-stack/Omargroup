@@ -7,7 +7,7 @@
     "tr": "Yerel üretim gücümüzü uluslararası bağlantılarımızla birleştiriyoruz.",
     "en": "We combine our local production strength with our international connections."
   },
-  "_usage": "Yeni ofis eklemek için items dizisine kayıt ekleyin. lat/lon harita işaretleri için kullanılır. address/phone/email boş bırakılırsa sitede 'bilgi eklenecek' durumu gösterilir; verified:false olan kayıtlar haritada 'doğrulama sürecinde' olarak işaretlenmez, yalnızca detayları gizlenir.",
+  "_usage": "Yeni ofis eklemek için items dizisine kayıt ekleyin. lat/lon dünya haritası işaretleri için kullanılır. labelAnchor (start/end) + labelDx/labelDy, etiketin işarete göre konumunu belirler; yakın şehirlerde çakışmayı önlemek için ayarlayın. address/phone/email boş bırakılırsa sitede 'bilgi eklenecek' durumu gösterilir.",
   "items": [
     {
       "id": "istanbul",
@@ -33,7 +33,8 @@
       "email": "",
       "verified": true,
       "labelAnchor": "start",
-      "labelDy": -14
+      "labelDx": 36,
+      "labelDy": 64
     },
     {
       "id": "corlu",
@@ -59,7 +60,8 @@
       "email": "",
       "verified": true,
       "labelAnchor": "end",
-      "labelDy": 34
+      "labelDx": -52,
+      "labelDy": 38
     },
     {
       "id": "zurich",
@@ -84,8 +86,9 @@
       "phone": "",
       "email": "",
       "verified": true,
-      "labelAnchor": "start",
-      "labelDy": -14
+      "labelAnchor": "end",
+      "labelDx": -56,
+      "labelDy": -34
     }
   ],
   "markets": {

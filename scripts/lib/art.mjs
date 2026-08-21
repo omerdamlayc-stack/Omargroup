@@ -2,6 +2,8 @@
 // Fotoğraf yerine; her sektöre özgü, ince çizgili, sinematik soyut kompozisyonlar üretir.
 // Tüm çıktılar inline SVG olarak gömülür; degrade kimlikleri (uid) ile çakışma önlenir.
 
+import { readFileSync } from 'node:fs';
+
 const GOLD = '#C6A15B';
 
 // Deterministik sözde-rastgele üretici (build'ler arasında sabit çıktı)
@@ -275,41 +277,55 @@ export function icon(name, size = 24, cls = 'icon') {
 
 /* ---------------- Dünya paneli ---------------- */
 
-// Sade, premium bir "küresel varlık" paneli: graticule + konum işaretleri + bağlantı yayları.
-// Doğruluk iddiası taşıyan bir harita değil; lokasyonların soyut, zarif bir temsili.
+// Nokta-matris dünya haritası. Kara dokusu Natural Earth 110m verisinden
+// üretilmiş sabit noktalardır (scripts/lib/world-dots.json; yenilemek için
+// scripts/tools/generate-world-dots.mjs). Ofis işaretleri aynı projeksiyonla
+// lon/lat üzerinden yerleştirilir; etiket kaydırmaları (labelAnchor/labelDx/
+// labelDy) locations.json'dan yönetilir.
+const WORLD = JSON.parse(readFileSync(new URL('./world-dots.json', import.meta.url), 'utf8'));
+
 export function worldPanel(locations, lang, tFn) {
-  const W = 1200, H = 520;
-  let out = '';
-  // Graticule
-  for (let i = 1; i < 12; i++) {
-    out += `<line x1="${(W / 12) * i}" y1="0" x2="${(W / 12) * i}" y2="${H}" stroke="currentColor" stroke-width="0.6" opacity="0.10"/>`;
-  }
-  for (let i = 1; i < 6; i++) {
-    out += `<line x1="0" y1="${(H / 6) * i}" x2="${W}" y2="${(H / 6) * i}" stroke="currentColor" stroke-width="0.6" opacity="0.10"/>`;
-  }
-  // Lon/lat → pano koordinatı (Avrupa/Anadolu odaklı pencere: lon 4..34, lat 50..38)
-  const px = (lon) => ((lon - 4) / 30) * W * 0.72 + W * 0.14;
-  const py = (lat) => ((50 - lat) / 12) * H * 0.56 + H * 0.2;
+  const W = WORLD.w, H = WORLD.h;
+  const px = (lon) => (lon + 180) * WORLD.scale;
+  const py = (lat) => WORLD.top + (WORLD.latMax - lat) * WORLD.scale;
   const pts = locations.map((l) => ({ ...l, x: px(l.lon), y: py(l.lat) }));
+
+  // Kara dokusu: tek path (yuvarlak uçlu 0.01px'lik segmentler = noktalar).
+  // Ofislere yakın noktalar altınla vurgulanır.
+  const nearR2 = 30 * 30;
+  let base = '', hot = '';
+  for (const [x, y] of WORLD.dots) {
+    const seg = `M${x} ${y}h.01`;
+    if (pts.some((p) => (p.x - x) * (p.x - x) + (p.y - y) * (p.y - y) < nearR2)) hot += seg;
+    else base += seg;
+  }
+  let out = `<path d="${base}" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" opacity="0.26"/>`;
+  if (hot) out += `<path d="${hot}" stroke="${GOLD}" stroke-width="3.3" stroke-linecap="round" opacity="0.6"/>`;
+
   // Bağlantı yayları
   for (let i = 0; i < pts.length; i++) {
     for (let j = i + 1; j < pts.length; j++) {
       const a = pts[i], b = pts[j];
-      const mx = (a.x + b.x) / 2, my = Math.min(a.y, b.y) - Math.abs(a.x - b.x) * 0.18 - 30;
-      out += `<path d="M ${f2(a.x)} ${f2(a.y)} Q ${f2(mx)} ${f2(my)}, ${f2(b.x)} ${f2(b.y)}" stroke="${GOLD}" stroke-width="1.1" opacity="0.5" stroke-dasharray="1 6" stroke-linecap="round"/>`;
+      if (Math.hypot(a.x - b.x, a.y - b.y) < 12) continue; // aynı bölge: yay çizme
+      const mx = (a.x + b.x) / 2, my = Math.min(a.y, b.y) - Math.abs(a.x - b.x) * 0.22 - 26;
+      out += `<path d="M ${f2(a.x)} ${f2(a.y)} Q ${f2(mx)} ${f2(my)}, ${f2(b.x)} ${f2(b.y)}" stroke="${GOLD}" stroke-width="1.1" opacity="0.55" stroke-dasharray="1 6" stroke-linecap="round"/>`;
     }
   }
-  // İşaretler + etiketler (labelAnchor / labelDy ile çakışmalar location verisinden yönetilir)
+
+  // İşaretler + kılavuz çizgili etiketler
   for (const p of pts) {
     const label = tFn(p.city, lang);
-    const anchor = p.labelAnchor || (p.x > W * 0.75 ? 'end' : 'start');
-    const dy = typeof p.labelDy === 'number' ? p.labelDy : -14;
-    const lx = anchor === 'end' ? p.x - 16 : p.x + 16;
-    out += `<circle cx="${f2(p.x)}" cy="${f2(p.y)}" r="4" fill="${GOLD}"/>`;
-    out += `<circle cx="${f2(p.x)}" cy="${f2(p.y)}" r="10" stroke="${GOLD}" stroke-width="1" opacity="0.5" class="pulse"/>`;
-    out += `<circle cx="${f2(p.x)}" cy="${f2(p.y)}" r="17" stroke="${GOLD}" stroke-width="0.7" opacity="0.22"/>`;
-    out += `<text x="${f2(lx)}" y="${f2(p.y + dy)}" text-anchor="${anchor}" class="world-label">${label}</text>`;
-    out += `<text x="${f2(lx)}" y="${f2(p.y + dy + 17)}" text-anchor="${anchor}" class="world-sub">${tFn(p.role, lang)}</text>`;
+    const anchor = p.labelAnchor || (p.x > W * 0.7 ? 'end' : 'start');
+    const dx = typeof p.labelDx === 'number' ? p.labelDx : anchor === 'end' ? -22 : 22;
+    const dy = typeof p.labelDy === 'number' ? p.labelDy : -18;
+    const lx = p.x + dx, ly = p.y + dy;
+    // Kılavuz çizgisi: işaretten etiket başlangıcına
+    const tipX = anchor === 'end' ? lx + 5 : lx - 5;
+    out += `<line x1="${f2(p.x)}" y1="${f2(p.y)}" x2="${f2(tipX)}" y2="${f2(ly - 6)}" stroke="${GOLD}" stroke-width="0.8" opacity="0.45" class="world-leader"/>`;
+    out += `<circle cx="${f2(p.x)}" cy="${f2(p.y)}" r="3.4" fill="${GOLD}"/>`;
+    out += `<circle cx="${f2(p.x)}" cy="${f2(p.y)}" r="9" stroke="${GOLD}" stroke-width="1" opacity="0.5" class="pulse"/>`;
+    out += `<text x="${f2(lx)}" y="${f2(ly)}" text-anchor="${anchor}" class="world-label">${label}</text>`;
+    out += `<text x="${f2(lx)}" y="${f2(ly + 17)}" text-anchor="${anchor}" class="world-sub">${tFn(p.role, lang)}</text>`;
   }
   return `<svg viewBox="0 0 ${W} ${H}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${locations.map((l) => tFn(l.city, lang)).join(', ')}">${out}</svg>`;
 }

@@ -66,6 +66,7 @@ Yayın öncesi kontrol listesi:
 ## Teknik Özellikler
 
 - Saf statik çıktı; harici bağımlılık ve izleme yok, fontlar self-host (KVKK dostu)
+- Küresel varlık haritası: Natural Earth 110m verisinden üretilmiş nokta-matris dünya haritası (`scripts/lib/world-dots.json`; yenilemek için `scripts/tools/generate-world-dots.mjs`) — build sırasında ağ erişimi gerekmez
 - TR varsayılan, EN `/en/` altında; her sayfada `hreflang` + canonical + Open Graph + Twitter Card
 - Organization, BreadcrumbList ve NewsArticle JSON-LD şemaları; `sitemap.xml` + `robots.txt`
 - Erişilebilirlik: klavye navigasyonu, atlama bağlantısı, `aria` etiketleri, `prefers-reduced-motion` desteği
